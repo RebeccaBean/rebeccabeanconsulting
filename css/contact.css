@@ -1,0 +1,515 @@
+/* 16. CONTACT PAGE - 3D HERO */
+#rb-contact-hero {
+  position: relative; isolation: isolate; overflow: hidden; padding: 34px 24px 42px;
+  background: radial-gradient(
+      ellipse at 15% 40%,
+      rgba(255,190,70,.20),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 85% 55%,
+      rgba(0,74,173,.12),
+      transparent 42%
+    ),
+    linear-gradient(
+      135deg,
+      var(--rb-cream),
+      #EEF4FB
+    );
+  font-family: var(--rb-font-heading);
+}
+#rb-contact-hero::before,
+#rb-contact-hero::after {
+  content: ""; position: absolute; border-radius: 50%; z-index: -1; pointer-events: none;
+}
+#rb-contact-hero::before {
+  width: 480px; height: 480px; top: -230px; right: -100px; background: rgba(255,190,50,.12);
+  filter: blur(75px); animation: rb-contact-hero-glow
+    9s ease-in-out infinite alternate;
+}
+#rb-contact-hero::after {
+  width: 400px; height: 400px; bottom: -260px; left: -100px; background: rgba(0,74,173,.12);
+  filter: blur(80px); animation: rb-contact-hero-glow
+    11s ease-in-out infinite alternate-reverse;
+}
+#rb-contact-hero .rb-hero-stage {
+  position: relative; max-width: 1440px; margin: 0 auto; perspective: 1400px;
+}
+#rb-contact-hero .rb-hero-depth {
+  position: absolute; inset: 12px 10px -10px 10px; border-radius: 19px;
+  background: linear-gradient(
+      120deg,
+      var(--rb-navy),
+      var(--rb-orange),
+      var(--rb-gold)
+    );
+  transform: translateZ(-35px)
+    rotateX(1.2deg); filter: blur(.2px); opacity: .65;
+  box-shadow: 0 28px 55px rgba(0,35,85,.22);
+}
+#rb-contact-hero .rb-hero-frame {
+  position: relative; overflow: hidden; border-radius: 17px; background: #FFFFFF;
+  transform: rotateX(1.2deg)
+    translateZ(0); transform-style: preserve-3d;
+  box-shadow: 0 18px 38px rgba(0,38,92,.17),
+    0 4px 12px rgba(0,38,92,.10),
+    inset 0 1px 0 rgba(255,255,255,.9);
+  transition: transform .7s cubic-bezier(.2,.7,.2,1),
+    box-shadow .7s ease;
+}
+#rb-contact-hero .rb-hero-frame:hover {
+  transform: rotateX(0deg)
+    translateY(-5px)
+    scale(1.004);
+  box-shadow: 0 30px 65px rgba(0,38,92,.22),
+    0 8px 20px rgba(0,38,92,.10);
+}
+#rb-contact-hero .rb-hero-image {
+  display: block; width: 100%; height: auto; object-fit: cover;
+}
+#rb-contact-hero .rb-hero-frame::after {
+  content: ""; position: absolute; top: -30%; bottom: -30%; left: -55%; width: 35%; pointer-events: none;
+  background: linear-gradient(
+      105deg,
+      transparent 0%,
+      rgba(255,255,255,.05) 25%,
+      rgba(255,255,255,.35) 50%,
+      rgba(255,255,255,.05) 75%,
+      transparent 100%
+    );
+  transform: skewX(-18deg); animation: rb-contact-light-sweep
+    8s ease-in-out infinite;
+}
+#rb-contact-hero .rb-orb,
+#rb-contact-form .rb-form-orb {
+  position: absolute; z-index: 4; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(
+      circle at 30% 25%,
+      #FFF8D8 0%,
+      var(--rb-gold) 42%,
+      var(--rb-orange) 75%,
+      #C96B00 100%
+    );
+  box-shadow: inset -5px -7px 12px rgba(120,65,0,.22),
+    inset 3px 4px 8px rgba(255,255,255,.65),
+    0 12px 24px rgba(120,75,0,.20);
+}
+#rb-contact-hero .rb-orb-one {
+  width: 28px; height: 28px; top: 12%; right: 5%;
+  animation: rb-contact-float-one
+    6s ease-in-out infinite;
+}
+#rb-contact-hero .rb-orb-two {
+  width: 15px; height: 15px; bottom: 13%; left: 3%;
+  animation: rb-contact-float-two
+    7s ease-in-out infinite;
+}
+#rb-contact-hero .rb-orb-three {
+  width: 10px; height: 10px; top: 44%; right: 2%;
+  animation: rb-contact-float-one
+    5s ease-in-out infinite reverse;
+}
+
+/* 17. CONTACT PAGE - DECORATIVE RIBBON */
+#rb-contact-ribbon {
+  position: relative; width: 100%; height: 65px; overflow: hidden; isolation: isolate;
+  background: var(--rb-cream);
+}
+#rb-contact-ribbon svg {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+}
+#rb-contact-ribbon .rb-ribbon-shadow {
+  fill: none; stroke: rgba(0,35,90,.13); stroke-width: 17; stroke-linecap: round;
+  transform: translateY(5px);
+}
+#rb-contact-ribbon .rb-ribbon-navy {
+  fill: none; stroke: var(--rb-navy); stroke-width: 11; stroke-linecap: round;
+}
+#rb-contact-ribbon .rb-ribbon-orange {
+  fill: none; stroke: var(--rb-orange); stroke-width: 5; stroke-linecap: round;
+}
+#rb-contact-ribbon .rb-ribbon-gold {
+  fill: none; stroke: var(--rb-gold); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 16 18;
+  animation: rb-contact-ribbon-flow
+    12s linear infinite;
+}
+
+/* 18. CONTACT PAGE - 3D CONTACT FORM */
+#rb-contact-form {
+  position: relative; isolation: isolate; overflow: hidden; padding: 72px 24px 85px;
+  background: radial-gradient(
+      ellipse at 8% 30%,
+      rgba(255,190,60,.19),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 90% 75%,
+      rgba(0,74,173,.12),
+      transparent 42%
+    ),
+    linear-gradient(
+      135deg,
+      #EEF4FB 0%,
+      var(--rb-cream) 50%,
+      #F5F8FC 100%
+    );
+  font-family: var(--rb-font-heading); color: #222222;
+}
+#rb-contact-form .rb-form-glow {
+  position: absolute; border-radius: 50%; filter: blur(65px); pointer-events: none; z-index: -1;
+}
+#rb-contact-form .rb-form-glow-one {
+  width: 350px; height: 350px; top: 5%; left: -160px; background: rgba(255,190,60,.20);
+  animation: rb-contact-form-glow
+    10s ease-in-out infinite alternate;
+}
+#rb-contact-form .rb-form-glow-two {
+  width: 420px; height: 420px; right: -180px; bottom: 0; background: rgba(0,74,173,.13);
+  animation: rb-contact-form-glow
+    12s ease-in-out infinite alternate-reverse;
+}
+#rb-contact-form .rb-contact-wrap {
+  max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: .82fr 1.18fr; gap: 65px;
+  align-items: center;
+}
+#rb-contact-form .rb-contact-copy {
+  position: relative; max-width: 430px; padding: 15px 0;
+}
+#rb-contact-form .rb-copy-accent {
+  width: 62px; height: 5px; margin-bottom: 23px; border-radius: 5px;
+  background: linear-gradient(
+      90deg,
+      var(--rb-orange),
+      var(--rb-gold)
+    );
+  box-shadow: 0 4px 12px rgba(255,148,14,.25);
+}
+#rb-contact-form .rb-contact-copy h2 {
+  color: var(--rb-navy); font-size: clamp(34px,4vw,47px); font-weight: 700; line-height: 1.13;
+  letter-spacing: -1.6px; margin: 0 0 22px;
+}
+#rb-contact-form .rb-contact-copy h2 span {
+  color: var(--rb-orange); font-style: italic;
+}
+#rb-contact-form .rb-contact-copy > p {
+  color: #555555; font-size: 15px; line-height: 1.85; margin: 0 0 16px;
+}
+#rb-contact-form .rb-contact-note {
+  position: relative; margin-top: 28px; padding: 20px 22px 20px 24px; border-radius: 13px;
+  border: 1px solid rgba(255,255,255,.9); border-left: 4px solid var(--rb-orange);
+  background: linear-gradient(
+      135deg,
+      rgba(255,255,255,.96),
+      rgba(255,255,255,.72)
+    );
+  box-shadow: 8px 12px 25px rgba(0,54,120,.08),
+    inset 0 1px 0 rgba(255,255,255,.9);
+  transform: perspective(700px)
+    rotateY(3deg);
+  transition: transform .5s ease,
+    box-shadow .5s ease;
+}
+#rb-contact-form .rb-contact-note:hover {
+  transform: perspective(700px)
+    rotateY(0deg)
+    translateY(-4px);
+  box-shadow: 12px 18px 32px rgba(0,54,120,.13);
+}
+#rb-contact-form .rb-contact-note strong {
+  display: block; color: var(--rb-navy); font-size: 14px; margin-bottom: 6px;
+}
+#rb-contact-form .rb-contact-note span {
+  display: block; color: #666666; font-size: 13px; line-height: 1.7;
+}
+#rb-contact-form .rb-form-scene {
+  position: relative; perspective: 1300px; padding: 10px 14px 18px 0;
+}
+#rb-contact-form .rb-form-shadow {
+  position: absolute; inset: 20px 0 0 20px; border-radius: 23px;
+  background: linear-gradient(
+      135deg,
+      var(--rb-navy),
+      #1675D1 48%,
+      var(--rb-orange)
+    );
+  transform: translateZ(-35px)
+    rotateY(-5deg)
+    rotateX(2deg);
+  box-shadow: 0 28px 50px rgba(0,48,110,.18);
+}
+#rb-contact-form .rb-contact-card {
+  position: relative; overflow: hidden; border-radius: 20px; border: 1px solid rgba(255,255,255,.95);
+  background: linear-gradient(
+      145deg,
+      #FFFFFF,
+      #FCFDFF
+    );
+  box-shadow: 0 25px 55px rgba(0,44,100,.15),
+    0 8px 18px rgba(0,44,100,.07),
+    inset 0 1px 0 #FFFFFF;
+  transform: rotateY(-3deg)
+    rotateX(1.5deg)
+    translateZ(20px); transform-style: preserve-3d;
+  transition: transform .65s cubic-bezier(.2,.7,.2,1),
+    box-shadow .65s ease;
+}
+#rb-contact-form .rb-contact-card:hover {
+  transform: rotateY(0deg)
+    rotateX(0deg)
+    translateY(-5px)
+    translateZ(25px);
+  box-shadow: 0 35px 70px rgba(0,44,100,.20),
+    0 12px 24px rgba(0,44,100,.08);
+}
+#rb-contact-form .rb-card-topline {
+  height: 6px;
+  background: linear-gradient(
+      90deg,
+      var(--rb-navy),
+      #1675D1 35%,
+      var(--rb-orange) 75%,
+      var(--rb-gold)
+    );
+}
+#rb-contact-form .rb-form-heading {
+  padding: 22px 27px 13px; transform: translateZ(12px);
+}
+#rb-contact-form .rb-form-heading h3 {
+  color: var(--rb-navy); font-size: 22px; font-weight: 700; letter-spacing: -.5px; margin: 0 0 6px;
+}
+#rb-contact-form .rb-form-heading p {
+  color: #777777; font-size: 13px; line-height: 1.6; margin: 0;
+}
+#rb-contact-form .rb-form-inner {
+  padding: 0 16px 16px;
+}
+#rb-contact-form .rb-form-frame {
+  display: block; width: 100%; height: 700px; border: 0; border-radius: 11px; background: #FFFFFF;
+}
+#rb-contact-form .rb-form-orb-one {
+  width: 23px; height: 23px; top: 8%; right: -5px;
+  animation: rb-contact-form-float
+    6s ease-in-out infinite;
+}
+#rb-contact-form .rb-form-orb-two {
+  width: 13px; height: 13px; bottom: 10%; left: -12px;
+  animation: rb-contact-form-float
+    7s ease-in-out infinite reverse;
+}
+#rb-contact-form .rb-form-orb-three {
+  width: 9px; height: 9px; top: 50%; right: -13px;
+  animation: rb-contact-form-float
+    5s ease-in-out infinite;
+}
+
+/* 19. CONTACT PAGE ANIMATIONS */
+
+@keyframes rb-contact-hero-glow {
+  from {
+    transform: translate3d(-15px,0,0)
+      scale(.92);
+  }
+  to {
+    transform: translate3d(25px,25px,0)
+      scale(1.12);
+  }
+}
+
+@keyframes rb-contact-light-sweep {
+  0%,
+  48% {
+    left: -55%; opacity: 0;
+  }
+  55% {
+    opacity: 1;
+  }
+  75%,
+  100% {
+    left: 130%; opacity: 0;
+  }
+}
+
+@keyframes rb-contact-float-one {
+  0%,
+  100% {
+    transform: translate3d(0,0,12px);
+  }
+  50% {
+    transform: translate3d(-8px,-16px,28px);
+  }
+}
+
+@keyframes rb-contact-float-two {
+  0%,
+  100% {
+    transform: translate3d(0,0,8px);
+  }
+  50% {
+    transform: translate3d(10px,-13px,22px);
+  }
+}
+
+@keyframes rb-contact-ribbon-flow {
+  to {
+    stroke-dashoffset: -340;
+  }
+}
+
+@keyframes rb-contact-form-glow {
+  from {
+    transform: translate3d(-10px,0,0)
+      scale(.9);
+  }
+  to {
+    transform: translate3d(25px,25px,0)
+      scale(1.12);
+  }
+}
+
+@keyframes rb-contact-form-float {
+  0%,
+  100% {
+    transform: translate3d(0,0,12px);
+  }
+  50% {
+    transform: translate3d(-7px,-14px,28px);
+  }
+}
+#rb-contact-form [data-aos] {
+  opacity: 0; transition: opacity .9s ease,
+    transform 1s cubic-bezier(.2,.7,.2,1);
+  will-change: opacity,transform;
+}
+#rb-contact-form [data-aos="fade-right"] {
+  transform: translate3d(-55px,0,0);
+}
+#rb-contact-form [data-aos="fade-left"] {
+  transform: translate3d(55px,0,0)
+    rotateY(-4deg);
+}
+#rb-contact-form [data-aos].rb-aos-visible {
+  opacity: 1; transform: translate3d(0,0,0);
+}
+#rb-contact-form [data-aos-delay="150"] {
+  transition-delay: .15s;
+}
+
+/* 20. CONTACT PAGE RESPONSIVE DESIGN */
+
+@media (max-width: 950px) {
+  #rb-contact-form .rb-contact-wrap {
+    grid-template-columns: 1fr; gap: 35px; max-width: 680px;
+  }
+  #rb-contact-form .rb-contact-copy {
+    max-width: 100%; text-align: center;
+  }
+  #rb-contact-form .rb-copy-accent {
+    margin-left: auto; margin-right: auto;
+  }
+  #rb-contact-form .rb-contact-note {
+    text-align: left; transform: none;
+  }
+  #rb-contact-form .rb-form-scene {
+    padding-right: 10px;
+  }
+}
+
+@media (max-width: 767px) {
+  #rb-contact-hero {
+    padding: 22px 13px 30px;
+  }
+  #rb-contact-hero .rb-hero-frame {
+    border-radius: 11px; transform: none;
+  }
+  #rb-contact-hero .rb-hero-depth {
+    border-radius: 12px; inset: 8px 6px -7px;
+  }
+  #rb-contact-hero .rb-orb-one {
+    width: 17px; height: 17px;
+  }
+  #rb-contact-hero .rb-orb-two {
+    width: 10px; height: 10px;
+  }
+  #rb-contact-hero .rb-orb-three {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  #rb-contact-ribbon {
+    height: 42px;
+  }
+  #rb-contact-ribbon .rb-ribbon-navy {
+    stroke-width: 8;
+  }
+  #rb-contact-ribbon .rb-ribbon-orange {
+    stroke-width: 4;
+  }
+  #rb-contact-form {
+    padding: 50px 14px 65px;
+  }
+  #rb-contact-form .rb-contact-wrap {
+    gap: 27px;
+  }
+  #rb-contact-form .rb-contact-copy h2 {
+    font-size: 34px;
+  }
+  #rb-contact-form .rb-contact-copy > p {
+    font-size: 14px;
+  }
+  #rb-contact-form .rb-form-scene {
+    padding: 8px 5px 14px 0;
+  }
+  #rb-contact-form .rb-contact-card,
+  #rb-contact-form .rb-contact-card:hover {
+    border-radius: 15px; transform: none;
+  }
+  #rb-contact-form .rb-form-shadow {
+    border-radius: 17px; inset: 14px 0 0 12px; transform: translateZ(-15px);
+  }
+  #rb-contact-form .rb-form-heading {
+    padding: 19px 16px 12px;
+  }
+  #rb-contact-form .rb-form-heading h3 {
+    font-size: 20px;
+  }
+  #rb-contact-form .rb-form-inner {
+    padding: 0 8px 10px;
+  }
+  #rb-contact-form .rb-form-frame {
+    height: 760px;
+  }
+  #rb-contact-form .rb-form-orb-one {
+    width: 16px; height: 16px;
+  }
+  #rb-contact-form .rb-form-orb-three {
+    display: none;
+  }
+  #rb-contact-form [data-aos="fade-right"] {
+    transform: translate3d(-25px,0,0);
+  }
+  #rb-contact-form [data-aos="fade-left"] {
+    transform: translate3d(25px,0,0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #rb-contact-hero *,
+  #rb-contact-hero *::before,
+  #rb-contact-hero *::after,
+  #rb-contact-form *,
+  #rb-contact-form *::before,
+  #rb-contact-form *::after {
+    animation: none !important; transition: none !important;
+  }
+  #rb-contact-hero::before,
+  #rb-contact-hero::after {
+    animation: none !important;
+  }
+  #rb-contact-ribbon .rb-ribbon-gold {
+    animation: none !important;
+  }
+  #rb-contact-form [data-aos] {
+    opacity: 1; transform: none;
+  }
+}
