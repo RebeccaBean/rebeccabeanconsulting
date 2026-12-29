@@ -1,0 +1,1192 @@
+/* =====================================================
+   REBECCA BEAN CONSULTING
+   CONSULTING PAGE
+   PREMIUM CONSOLIDATED CSS
+===================================================== */
+
+/* 01. PAGE FOUNDATION */
+
+.consulting-page {
+  --navy: #004AAD;
+  --deep: #003477;
+  --orange: #FF940E;
+  --gold: #FEB803;
+  --cream: #FFF9F2;
+  --ink: #172E50;
+  --body: #435268;
+
+  color: var(--ink);
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.consulting-page * {
+  box-sizing: border-box;
+}
+
+.consulting-page section {
+  position: relative;
+  overflow: hidden;
+}
+
+.consulting-container {
+  width: min(1160px, calc(100% - 44px));
+  margin: auto;
+}
+
+.consulting-page h1,
+.consulting-page h2,
+.consulting-page h3 {
+  font-family: "Poppins", Arial, sans-serif;
+  line-height: 1.2;
+}
+
+.consulting-page h2 {
+  font-size: clamp(30px, 3.5vw, 43px);
+  letter-spacing: -.8px;
+  margin: 10px 0 16px;
+}
+
+.consulting-page h2 span,
+.consulting-hero h1 span {
+  color: var(--orange);
+}
+
+.consulting-page p {
+  color: var(--body);
+}
+
+.consulting-kicker {
+  display: inline-block;
+  color: #BF6500;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.consulting-section-heading {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 38px;
+}
+
+.consulting-section-heading p {
+  font-size: 17px;
+  margin: 0;
+}
+
+
+/* 02. BUTTONS */
+
+.consulting-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 49px;
+  padding: 13px 23px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 14px;
+
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease;
+}
+
+.consulting-button:hover {
+  transform: translateY(-3px);
+}
+
+.consulting-button-primary {
+  color: #fff;
+  background: linear-gradient(135deg, #FF940E, #D96B00);
+  box-shadow: 0 9px 24px rgba(255,148,14,.25);
+}
+
+.consulting-button-primary:hover {
+  box-shadow: 0 13px 28px rgba(255,148,14,.4);
+}
+
+.consulting-text-link {
+  color: var(--navy);
+  font-weight: 800;
+  text-underline-offset: 5px;
+}
+
+.consulting-page a:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 4px;
+}
+
+
+/* 03. HERO */
+
+.consulting-hero {
+  padding: 62px 0 68px;
+
+  background:
+    radial-gradient(
+      circle at 90% 20%,
+      #DCECFB,
+      transparent 45%
+    ),
+    linear-gradient(
+      130deg,
+      #FFF9F2,
+      #FFF1DE 60%,
+      #EEF4FB
+    );
+}
+
+.consulting-hero-grid {
+  display: grid;
+  grid-template-columns: 1.08fr .92fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.consulting-hero h1 {
+  color: var(--deep);
+  font-size: clamp(40px, 4.6vw, 64px);
+  letter-spacing: -1.8px;
+  margin: 14px 0 24px;
+}
+
+.consulting-hero-intro {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--navy) !important;
+}
+
+.consulting-hero-copy > p:not(.consulting-hero-note) {
+  max-width: 620px;
+}
+
+.consulting-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 26px 0;
+}
+
+.consulting-hero-note {
+  font-size: 13px;
+  font-weight: 700;
+  color: #526174;
+}
+
+.consulting-hero-note span {
+  color: var(--orange);
+}
+
+.consulting-hero-visual {
+  position: relative;
+  max-width: 440px;
+  margin: auto;
+  width: 100%;
+}
+
+.consulting-photo-frame {
+  position: relative;
+  padding: 12px;
+  border-radius: 30px;
+
+  background: linear-gradient(
+    135deg,
+    var(--gold),
+    var(--orange),
+    var(--navy)
+  );
+
+  box-shadow: 0 24px 55px rgba(0,52,119,.21);
+  transform: rotate(2deg);
+}
+
+.consulting-portrait {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 4.7;
+  object-fit: cover;
+  border-radius: 21px;
+  background: #DDE8F2;
+}
+
+.consulting-photo-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin: 0 12px;
+  padding: 15px 18px;
+  border-radius: 0 0 20px 20px;
+
+  background: rgba(6,27,54,.86);
+  color: white;
+  backdrop-filter: blur(8px);
+}
+
+.consulting-photo-caption > span {
+  font: 700 48px Georgia, serif;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.consulting-photo-caption strong,
+.consulting-photo-caption small,
+.consulting-floating-note strong,
+.consulting-floating-note small {
+  display: block;
+}
+
+.consulting-photo-caption small {
+  color: #FFEBD2;
+}
+
+.consulting-floating-note {
+  position: absolute;
+  right: -24px;
+  top: 9%;
+
+  display: flex;
+  gap: 12px;
+  align-items: center;
+
+  padding: 14px 18px;
+  border-radius: 15px;
+  background: white;
+
+  box-shadow: 0 12px 30px rgba(0,52,119,.17);
+  transform: rotate(-3deg);
+  font-size: 13px;
+}
+
+.consulting-floating-note > span {
+  font-size: 26px;
+  color: var(--orange);
+}
+
+.consulting-floating-note small {
+  color: #526174;
+}
+
+
+/* 04. CONSULTING PRICING */
+
+.consulting-options {
+  padding: 65px 0 75px;
+  background: var(--cream);
+}
+
+.consulting-pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+.consulting-price-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+  padding: 34px 27px;
+
+  border: 1px solid #DCE6F0;
+  border-radius: 22px;
+  background: white;
+
+  box-shadow: 0 13px 34px rgba(0,52,119,.09);
+
+  transition:
+    transform .3s ease,
+    box-shadow .3s ease;
+}
+
+.consulting-price-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 38px rgba(0,52,119,.14);
+}
+
+.consulting-price-featured {
+  border: 2px solid var(--orange);
+  box-shadow: 0 16px 38px rgba(255,148,14,.13);
+}
+
+.consulting-featured-tag {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  white-space: nowrap;
+  padding: 6px 14px;
+  border-radius: 25px;
+
+  background: var(--orange);
+  color: white;
+
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .6px;
+}
+
+.consulting-price-label {
+  color: #B45B00;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.consulting-price-card h3 {
+  font-size: 24px;
+  color: var(--navy);
+  margin: 12px 0;
+}
+
+.consulting-price-description {
+  min-height: 90px;
+  margin: 0;
+}
+
+.consulting-price {
+  margin: 20px 0;
+  padding: 15px 0;
+  border-block: 1px solid #E3EBF3;
+
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 42px;
+  font-weight: 800;
+  color: var(--navy);
+
+  white-space: nowrap;
+}
+
+.consulting-price small {
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #65758A;
+}
+
+.consulting-includes {
+  padding: 0;
+  margin: 0 0 25px;
+  list-style: none;
+  flex: 1;
+}
+
+.consulting-includes li {
+  position: relative;
+  padding: 0 0 12px 24px;
+  font-size: 14px;
+}
+
+.consulting-includes li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #007A78;
+  font-weight: 800;
+}
+
+.consulting-price-card .consulting-button {
+  width: 100%;
+}
+
+.consulting-pricing-note {
+  max-width: 760px;
+  text-align: center;
+  margin: 28px auto 0;
+  font-size: 13px;
+}
+
+.consulting-payment-notice {
+  max-width: 600px;
+  margin: 18px auto 0;
+  padding: 12px 18px;
+
+  background: #FFF0D5;
+  border-left: 4px solid var(--orange);
+  border-radius: 8px;
+
+  text-align: center;
+  font-weight: 700;
+}
+
+.consulting-payment-notice[hidden] {
+  display: none;
+}
+
+
+/* 05. COLORFUL 5D PROCESS
+   ORIGINAL CIRCLES AND ANIMATIONS PRESERVED
+*/
+
+.consulting-process {
+  padding: 70px 0 78px;
+
+  background: linear-gradient(
+    180deg,
+    #FFF4E4,
+    #FFF9F2
+  );
+}
+
+.consulting-process-track {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+/* Metallic connecting line */
+
+.consulting-process-track::before {
+  content: "";
+  position: absolute;
+  left: 7%;
+  right: 7%;
+  top: 67px;
+  height: 12px;
+  border-radius: 30px;
+
+  background: linear-gradient(
+    180deg,
+    #fff,
+    #8B9DB1 35%,
+    #17385D 55%,
+    #fff
+  );
+
+  box-shadow: 0 3px 6px rgba(0,52,119,.21);
+}
+
+.consulting-process-step {
+  position: relative;
+  z-index: 1;
+
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Dimensional circles */
+
+.consulting-process-circle {
+  position: relative;
+
+  width: 136px;
+  height: 136px;
+  max-width: 100%;
+  aspect-ratio: 1;
+
+  border-radius: 50%;
+  border: 4px solid white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+
+  box-shadow:
+    0 0 0 2px rgba(255,148,14,.6),
+    0 0 0 5px rgba(255,255,255,.75),
+    0 12px 22px rgba(0,52,119,.27),
+    inset 0 4px 9px rgba(255,255,255,.44),
+    inset 0 -12px 16px rgba(0,0,0,.19);
+
+  animation: consulting-five-pulse 10s ease-in-out infinite;
+}
+
+/* Gloss effect */
+
+.consulting-process-circle::after {
+  content: "";
+  position: absolute;
+  top: 6%;
+  left: 12%;
+  width: 76%;
+  height: 38%;
+  border-radius: 50%;
+
+  background: linear-gradient(
+    rgba(255,255,255,.46),
+    transparent
+  );
+}
+
+/* Original colors */
+
+.consulting-process-circle.blue {
+  background: radial-gradient(
+    circle at 32% 25%,
+    #1684E5,
+    #0060BD 40%,
+    #00316F
+  );
+}
+
+.consulting-process-circle.orange {
+  background: radial-gradient(
+    circle at 32% 25%,
+    #FFB64D,
+    #FF8500 42%,
+    #D95400
+  );
+}
+
+.consulting-process-circle.gold {
+  background: radial-gradient(
+    circle at 32% 25%,
+    #FFD75C,
+    #FFAE00 42%,
+    #D98500
+  );
+}
+
+.consulting-process-circle strong {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 66px;
+  font-weight: 800;
+  text-shadow: 0 3px 4px rgba(0,0,0,.27);
+}
+
+/* Sequential animation delays */
+
+.consulting-process-step:nth-child(2)
+.consulting-process-circle {
+  animation-delay: -8s;
+}
+
+.consulting-process-step:nth-child(3)
+.consulting-process-circle {
+  animation-delay: -6s;
+}
+
+.consulting-process-step:nth-child(4)
+.consulting-process-circle {
+  animation-delay: -4s;
+}
+
+.consulting-process-step:nth-child(5)
+.consulting-process-circle {
+  animation-delay: -2s;
+}
+
+/* Original sequential glow */
+
+@keyframes consulting-five-pulse {
+
+  0%, 14%, 100% {
+    transform: scale(1);
+    filter: brightness(1);
+  }
+
+  7% {
+    transform: scale(1.07);
+    filter: brightness(1.18);
+
+    box-shadow:
+      0 0 0 3px #FEB803,
+      0 0 24px 6px rgba(255,148,14,.47),
+      0 12px 22px rgba(0,52,119,.27),
+      inset 0 4px 9px rgba(255,255,255,.44);
+  }
+
+}
+
+/* Process description cards */
+
+.consulting-process-card {
+  flex: 1;
+  width: 100%;
+
+  margin-top: -10px;
+  padding: 28px 13px 20px;
+
+  border: 1px solid white;
+  border-radius: 18px;
+
+  background: linear-gradient(
+    145deg,
+    #fff,
+    #FFEBD2
+  );
+
+  box-shadow: 0 7px 17px rgba(0,52,119,.09);
+}
+
+.consulting-process-card h3 {
+  color: var(--navy);
+  font-size: 20px;
+  margin: 0 0 9px;
+}
+
+.consulting-process-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+  color: #34445A;
+}
+
+
+/* 06. AREAS OF SUPPORT WITH ICONS */
+
+.consulting-support {
+  padding: 70px 0;
+  background: #F0F6FD;
+}
+
+.consulting-support-layout {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 70px;
+  align-items: start;
+}
+
+.consulting-support-intro {
+  position: sticky;
+  top: 145px;
+}
+
+.consulting-support-intro h2 {
+  color: var(--navy);
+}
+
+.consulting-support-list {
+  display: grid;
+  gap: 12px;
+}
+
+.consulting-support-item {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 16px;
+  align-items: start;
+
+  padding: 18px 20px;
+
+  border: 1px solid #D9E6F3;
+  border-radius: 15px;
+  background: #fff;
+
+  box-shadow: 0 5px 16px rgba(0,52,119,.04);
+
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease;
+}
+
+.consulting-support-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(0,52,119,.1);
+}
+
+/* Icon circles */
+
+.consulting-support-icon {
+  display: grid;
+  place-items: center;
+
+  width: 44px;
+  height: 44px;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #FFF1D7,
+    #FFE3B4
+  );
+
+  border: 1px solid rgba(255,148,14,.35);
+  color: var(--navy);
+}
+
+/* SVG icon styling */
+
+.consulting-support-icon svg {
+  width: 24px;
+  height: 24px;
+
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.consulting-support-item h3 {
+  font-size: 17px;
+  color: var(--navy);
+  margin: 0 0 5px;
+}
+
+.consulting-support-item p {
+  font-size: 15px;
+  margin: 0;
+}
+
+
+/* 07. BUSINESS PULSE */
+
+.consulting-pulse {
+  padding: 65px 0;
+  background: #fff;
+}
+
+.consulting-pulse-panel {
+  display: grid;
+  grid-template-columns: 1fr 170px;
+  align-items: center;
+  gap: 35px;
+
+  padding: 45px 52px;
+  border-radius: 25px;
+
+  background: linear-gradient(
+    125deg,
+    #003477,
+    #06172F 70%,
+    #004AAD
+  );
+
+  box-shadow: 0 20px 48px rgba(0,52,119,.22);
+}
+
+.consulting-pulse-panel .consulting-kicker {
+  color: #FEB803;
+}
+
+.consulting-pulse-panel h2 {
+  color: white;
+}
+
+.consulting-pulse-panel h2 span {
+  color: #FEB803;
+}
+
+.consulting-pulse-panel p {
+  color: #E5EEFC;
+  font-size: 17px;
+}
+
+.consulting-pulse-coming-soon {
+  display: inline-block;
+  padding: 9px 15px;
+
+  border: 1px solid rgba(254,184,3,.44);
+  border-radius: 8px;
+
+  color: #FFE6A8;
+  font-size: 13px;
+}
+
+.consulting-pulse-mark {
+  display: grid;
+  place-content: center;
+
+  width: 165px;
+  height: 165px;
+
+  border-radius: 50%;
+  border: 5px solid #FEB803;
+
+  background: radial-gradient(
+    circle at 30% 20%,
+    #1684E5,
+    #00316F
+  );
+
+  color: white;
+
+  box-shadow:
+    0 0 0 5px rgba(255,255,255,.19),
+    0 15px 30px rgba(0,0,0,.33);
+
+  text-align: center;
+}
+
+.consulting-pulse-mark strong {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 70px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.consulting-pulse-mark span {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+
+/* 08. HYBRID FINAL CTA */
+
+.consulting-final {
+  position: relative;
+  padding: 75px 0 70px;
+
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(254,184,3,.17),
+      transparent 55%
+    ),
+    linear-gradient(
+      135deg,
+      #FFEBD2,
+      #FFF9F2
+    );
+
+  text-align: center;
+}
+
+.consulting-final-inner {
+  max-width: 850px;
+}
+
+.consulting-final h2 {
+  color: var(--navy);
+  font-size: clamp(32px, 4vw, 46px);
+  line-height: 1.2;
+  margin: 15px 0 24px;
+}
+
+.consulting-final-lead {
+  max-width: 740px;
+  margin: 0 auto 22px;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.consulting-final-highlight {
+  margin: 20px auto;
+  padding: 15px 20px;
+
+  max-width: 700px;
+
+  color: var(--navy);
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: clamp(20px, 2.5vw, 27px);
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.consulting-final-inner > p:not(.consulting-final-lead) {
+  max-width: 680px;
+  margin: 0 auto 28px;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.consulting-final .consulting-button {
+  min-height: 54px;
+  padding: 15px 30px;
+  font-size: 15px;
+}
+
+.consulting-final-note {
+  margin-top: 23px;
+
+  color: #A75B08;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .3px;
+}
+
+.consulting-final-signature {
+  margin-top: 26px;
+
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.consulting-final-signature span {
+  display: block;
+
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #526174;
+}
+
+
+/* 09. SCROLL REVEAL ANIMATIONS */
+
+.consulting-page [data-aos] {
+  opacity: 0;
+
+  transition:
+    opacity .75s ease,
+    transform .75s cubic-bezier(.2,.7,.2,1);
+}
+
+.consulting-page [data-aos="fade-up"] {
+  transform: translateY(22px);
+}
+
+.consulting-page [data-aos="fade-left"] {
+  transform: translateX(28px);
+}
+
+.consulting-page [data-aos="fade-right"] {
+  transform: translateX(-28px);
+}
+
+.consulting-page [data-aos="zoom-in"] {
+  transform: scale(.96);
+}
+
+.consulting-page [data-aos].rb-aos-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.consulting-page [data-aos-delay="100"] {
+  transition-delay: .1s;
+}
+
+.consulting-page [data-aos-delay="150"] {
+  transition-delay: .15s;
+}
+
+.consulting-page [data-aos-delay="200"] {
+  transition-delay: .2s;
+}
+
+.consulting-page [data-aos-delay="300"] {
+  transition-delay: .3s;
+}
+
+.consulting-page [data-aos-delay="400"] {
+  transition-delay: .4s;
+}
+
+
+/* 10. TABLET */
+
+@media (max-width: 1000px) {
+
+  .consulting-hero-grid {
+    gap: 30px;
+  }
+
+  .consulting-process-track {
+    gap: 9px;
+  }
+
+  .consulting-process-circle {
+    width: 112px;
+    height: 112px;
+  }
+
+  .consulting-process-track::before {
+    top: 55px;
+  }
+
+  .consulting-process-circle strong {
+    font-size: 54px;
+  }
+
+  .consulting-process-card {
+    padding: 25px 9px 15px;
+  }
+
+  .consulting-process-card h3 {
+    font-size: 17px;
+  }
+
+  .consulting-process-card p {
+    font-size: 13px;
+  }
+
+  .consulting-support-layout {
+    gap: 35px;
+  }
+
+  .consulting-price-card {
+    padding: 30px 19px;
+  }
+
+}
+
+
+/* 11. MOBILE AND SMALL TABLET */
+
+@media (max-width: 800px) {
+
+  .consulting-hero-grid,
+  .consulting-support-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .consulting-hero-visual {
+    max-width: 400px;
+  }
+
+  .consulting-support-intro {
+    position: static;
+  }
+
+  .consulting-process-track {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .consulting-process-track::before {
+    display: none;
+  }
+
+  .consulting-process-circle {
+    width: 125px;
+    height: 125px;
+  }
+
+  .consulting-process-step:last-child {
+    grid-column: 1 / -1;
+    width: calc(50% - 11px);
+    justify-self: center;
+  }
+
+  .consulting-pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 530px;
+    margin: auto;
+  }
+
+  .consulting-price-description {
+    min-height: 0;
+  }
+
+  .consulting-pulse-panel {
+    grid-template-columns: 1fr;
+    text-align: center;
+    justify-items: center;
+  }
+
+}
+
+
+/* 12. SMALL MOBILE */
+
+@media (max-width: 560px) {
+
+  .consulting-container {
+    width: min(100% - 32px, 1160px);
+  }
+
+  .consulting-hero,
+  .consulting-options,
+  .consulting-process,
+  .consulting-support,
+  .consulting-pulse,
+  .consulting-final {
+    padding-top: 48px;
+    padding-bottom: 52px;
+  }
+
+  .consulting-hero h1 {
+    font-size: 39px;
+  }
+
+  .consulting-hero-intro {
+    font-size: 17px;
+  }
+
+  .consulting-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .consulting-floating-note {
+    right: 0;
+    top: 4%;
+    padding: 9px 12px;
+  }
+
+  .consulting-photo-frame {
+    transform: none;
+  }
+
+  .consulting-process-track {
+    gap: 12px;
+  }
+
+  .consulting-process-circle {
+    width: 100px;
+    height: 100px;
+  }
+
+  .consulting-process-circle strong {
+    font-size: 48px;
+  }
+
+  .consulting-process-card h3 {
+    font-size: 16px;
+  }
+
+  .consulting-process-card p {
+    font-size: 13px;
+  }
+
+  .consulting-pulse-panel {
+    padding: 30px 22px;
+  }
+
+  .consulting-pulse-mark {
+    width: 125px;
+    height: 125px;
+  }
+
+  .consulting-price {
+    font-size: 37px;
+  }
+
+  .consulting-final-lead,
+  .consulting-final-inner > p:not(.consulting-final-lead) {
+    font-size: 16px;
+  }
+
+}
+
+
+/* 13. REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .consulting-page *,
+  .consulting-page *::before,
+  .consulting-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .consulting-page [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+}
+
+/* =====================================================
+   END CONSULTING PAGE CSS
+===================================================== */

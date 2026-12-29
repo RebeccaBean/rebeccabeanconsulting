@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>5D Business Pulse | Rebecca Bean Consulting</title>
+
+  <meta name="description"
+        content="Discover your business strengths and opportunities with the free 5D Business Pulse Assessment from Rebecca Bean Consulting.">
+
+  <meta name="author" content="Rebecca Bean Consulting">
+
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+  <!-- GLOBAL WEBSITE CSS -->
+  <link rel="stylesheet" href="css/global.css">
+
+  <!-- BUSINESS PULSE CSS -->
+  <link rel="stylesheet" href="css/business-pulse.css">
+
+</head>
+
+<body>
+
+  <!-- GLOBAL HEADER -->
+  <div id="site-header"></div>
+
+<section class="rb-pulse-hero">
+
+  <!-- BRAND HEADER -->
+  <div class="rb-pulse-top">
+    <div class="rb-pulse-shell rb-pulse-top-inner">
+
+      <a href="https://beansdreams.org/index.html"
+         aria-label="Rebecca Bean Consulting Home">
+
+        <img
+          class="rb-pulse-logo"
+          src="PASTE-YOUR-LOGO-URL-HERE"
+          alt="Rebecca Bean Consulting"
+        >
+
+      </a>
+
+      <div class="rb-pulse-top-label">
+        Free Business Assessment
+      </div>
+
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div class="rb-pulse-main">
+    <div class="rb-pulse-shell">
+
+      <div class="rb-pulse-content">
+
+        <div class="rb-pulse-eyebrow">
+          Free • 5D Business Pulse
+        </div>
+
+        <h1 class="rb-pulse-title">
+          How Healthy Is Your Business?
+          <span>Discover Your Potential.</span>
+        </h1>
+
+        <p class="rb-pulse-description">
+          Discover your business strengths and uncover
+          opportunities to improve how your business operates.
+        </p>
+
+        <!-- BENEFITS -->
+        <div class="rb-pulse-benefits">
+
+          <div class="rb-pulse-benefit">
+            <div class="rb-pulse-icon">↗</div>
+            <p>
+              Identify areas where your business
+              <strong>is thriving.</strong>
+            </p>
+          </div>
+
+          <div class="rb-pulse-benefit">
+            <div class="rb-pulse-icon">✦</div>
+            <p>
+              Discover opportunities to
+              <strong>simplify and grow.</strong>
+            </p>
+          </div>
+
+          <div class="rb-pulse-benefit">
+            <div class="rb-pulse-icon">✉</div>
+            <p>
+              Receive a personalized
+              <strong>business report by email.</strong>
+            </p>
+          </div>
+
+        </div>
+
+        <!-- ASSESSMENT INVITATION -->
+        <div class="rb-pulse-card">
+
+          <h2>Your Business Pulse Assessment</h2>
+
+          <p class="rb-pulse-card-sub">
+            15 quick questions • Personalized results
+          </p>
+
+          <div class="rb-pulse-meta">
+            <span>Free assessment</span>
+            <span>Personalized report</span>
+            <span>Email delivery</span>
+          </div>
+
+          <p class="rb-pulse-privacy">
+            Enter your name and email to receive your
+            personalized business report.
+          </p>
+
+          <a class="rb-pulse-cta"
+             href="#assessment-survey">
+            START YOUR ASSESSMENT
+            <span>→</span>
+          </a>
+
+          <div class="rb-pulse-footer">
+            Rebecca Bean Consulting • A Bean’s Dreams Company
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</section>
+
+  <!-- GLOBAL FOOTER -->
+  <div id="site-footer"></div>
+
+
+  <!-- HEADER / FOOTER LOADER -->
+  <script>
+    document.addEventListener("DOMContentLoaded", async function () {
+
+      async function loadComponent(elementId, file) {
+        const container = document.getElementById(elementId);
+
+        if (!container) return;
+
+        try {
+          const response = await fetch(file);
+
+          if (!response.ok) {
+            throw new Error("Unable to load " + file);
+          }
+
+          container.innerHTML = await response.text();
+
+        } catch (error) {
+          console.error(error);
+        }
+      }
+
+      await Promise.all([
+        loadComponent("site-header", "/header.html"),
+        loadComponent("site-footer", "/footer.html")
+      ]);
+
+    });
+  </script>
+
+</body>
+</html>

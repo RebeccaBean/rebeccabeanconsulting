@@ -1,0 +1,2216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover the health of your business with the free Business Pulse Assessment from Rebecca Bean Consulting.">
+<title>Business Pulse Assessment | Rebecca Bean Consulting</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================================
+   REBECCA BEAN CONSULTING — BUSINESS PULSE
+   Standalone page. All styles are scoped to #business-pulse.
+========================================================= */
+
+#business-pulse {
+  --navy: #004AAD;
+  --deep: #062B59;
+  --midnight: #061B36;
+  --orange: #FF940E;
+  --gold: #FEB803;
+  --cream: #FFF9F2;
+  --pale: #FFEBD2;
+  --white: #FFFFFF;
+  --ink: #222831;
+  --muted: #647184;
+  --line: #E6E8EC;
+  --soft-blue: #EEF4FC;
+  --green: #26835D;
+  --shadow: 0 22px 65px rgba(6, 43, 89, .09);
+
+  width: 100%;
+  overflow: hidden;
+  color: var(--ink);
+  background: var(--cream);
+  font-family: "Open Sans", sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+#business-pulse *,
+#business-pulse *::before,
+#business-pulse *::after {
+  box-sizing: border-box;
+}
+
+#business-pulse h1,
+#business-pulse h2,
+#business-pulse h3,
+#business-pulse h4 {
+  margin: 0;
+  color: var(--deep);
+  font-family: "Poppins", sans-serif;
+  line-height: 1.18;
+}
+
+#business-pulse p {
+  margin: 0;
+}
+
+#business-pulse button,
+#business-pulse input {
+  font: inherit;
+}
+
+#business-pulse button {
+  cursor: pointer;
+}
+
+#business-pulse .bp-shell {
+  width: min(1160px, calc(100% - 52px));
+  margin: 0 auto;
+}
+
+#business-pulse .bp-topbar {
+  position: relative;
+  z-index: 2;
+  padding: 23px 0;
+  background: rgba(255,249,242,.96);
+  border-bottom: 1px solid rgba(6,43,89,.08);
+}
+
+#business-pulse .bp-brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: var(--deep);
+  text-decoration: none;
+}
+
+#business-pulse .bp-brand-mark {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  place-items: center;
+  border-radius: 13px;
+  background: var(--navy);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+#business-pulse .bp-brand-name {
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  line-height: 1.35;
+}
+
+#business-pulse .bp-brand-name span {
+  display: block;
+  color: var(--muted);
+  font-family: "Open Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+#business-pulse .bp-hero {
+  position: relative;
+  padding: 88px 0 86px;
+  background:
+    radial-gradient(circle at 83% 45%, rgba(254,184,3,.17), transparent 25%),
+    linear-gradient(135deg, #FFF9F2 0%, #FFF5E8 100%);
+}
+
+#business-pulse .bp-hero-grid {
+  display: grid;
+  grid-template-columns: 1.12fr .88fr;
+  align-items: center;
+  gap: 65px;
+}
+
+#business-pulse .bp-hero-copy {
+  position: relative;
+  z-index: 1;
+}
+
+#business-pulse .bp-hero h1 {
+  max-width: 690px;
+  margin-bottom: 25px;
+  font-size: clamp(42px, 5.7vw, 70px);
+  font-weight: 700;
+  letter-spacing: -.055em;
+}
+
+#business-pulse .bp-hero h1 span {
+  color: var(--navy);
+}
+
+#business-pulse .bp-hero-description {
+  max-width: 610px;
+  color: #4E5B6C;
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+#business-pulse .bp-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 30px;
+  color: var(--deep);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+#business-pulse .bp-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+#business-pulse .bp-meta-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--orange);
+}
+
+#business-pulse .bp-hero-art {
+  position: relative;
+  display: grid;
+  min-height: 390px;
+  place-items: center;
+}
+
+#business-pulse .bp-pulse-orbit {
+  position: relative;
+  display: grid;
+  width: 330px;
+  height: 330px;
+  place-items: center;
+  border: 1px solid rgba(0,74,173,.16);
+  border-radius: 50%;
+  animation: bp-float 7s ease-in-out infinite;
+}
+
+#business-pulse .bp-pulse-orbit::before,
+#business-pulse .bp-pulse-orbit::after {
+  position: absolute;
+  content: "";
+  border: 1px solid rgba(0,74,173,.15);
+  border-radius: 50%;
+}
+
+#business-pulse .bp-pulse-orbit::before {
+  inset: 27px;
+}
+
+#business-pulse .bp-pulse-orbit::after {
+  inset: 57px;
+}
+
+#business-pulse .bp-pulse-core {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 176px;
+  height: 176px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(145deg, var(--navy), var(--deep));
+  box-shadow: 0 18px 50px rgba(0,74,173,.24);
+  color: white;
+  text-align: center;
+}
+
+#business-pulse .bp-pulse-core strong {
+  font-family: "Poppins", sans-serif;
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: -.05em;
+}
+
+#business-pulse .bp-pulse-core span {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+#business-pulse .bp-orbit-point {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  width: 53px;
+  height: 53px;
+  place-items: center;
+  border: 5px solid var(--cream);
+  border-radius: 50%;
+  background: var(--orange);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  box-shadow: 0 7px 20px rgba(6,43,89,.12);
+}
+
+#business-pulse .bp-orbit-point.one { top: 14px; left: 138px; }
+#business-pulse .bp-orbit-point.two { top: 90px; right: 2px; background: var(--navy); }
+#business-pulse .bp-orbit-point.three { right: 38px; bottom: 28px; background: var(--gold); color: var(--deep); }
+#business-pulse .bp-orbit-point.four { bottom: 25px; left: 37px; background: var(--navy); }
+#business-pulse .bp-orbit-point.five { top: 88px; left: 0; background: var(--orange); }
+
+#business-pulse .bp-orbit-caption {
+  position: absolute;
+  right: -10px;
+  bottom: 4px;
+  padding: 12px 17px;
+  border: 1px solid rgba(6,43,89,.08);
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(6,43,89,.08);
+  color: var(--deep);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@keyframes bp-float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+
+#business-pulse .bp-intro-strip {
+  padding: 28px 0;
+  background: var(--deep);
+  color: white;
+}
+
+#business-pulse .bp-intro-strip-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+#business-pulse .bp-intro-strip strong {
+  font-family: "Poppins", sans-serif;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+#business-pulse .bp-intro-strip span {
+  color: rgba(255,255,255,.76);
+  font-size: 15px;
+}
+
+#business-pulse .bp-main {
+  padding: 76px 0 100px;
+}
+
+#business-pulse .bp-section-heading {
+  max-width: 750px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+#business-pulse .bp-section-heading h2 {
+  margin-bottom: 15px;
+  font-size: clamp(32px, 4vw, 45px);
+  letter-spacing: -.04em;
+}
+
+#business-pulse .bp-section-heading p {
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+#business-pulse .bp-panel {
+  padding: clamp(25px, 4vw, 48px);
+  border: 1px solid rgba(6,43,89,.09);
+  border-radius: 22px;
+  background: white;
+  box-shadow: var(--shadow);
+}
+
+#business-pulse .bp-contact-panel {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+#business-pulse .bp-panel-heading {
+  margin-bottom: 30px;
+}
+
+#business-pulse .bp-panel-heading h3 {
+  margin-bottom: 10px;
+  font-size: 26px;
+  letter-spacing: -.025em;
+}
+
+#business-pulse .bp-panel-heading p {
+  color: var(--muted);
+  font-size: 16px;
+}
+
+#business-pulse .bp-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 23px 20px;
+}
+
+#business-pulse .bp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+#business-pulse .bp-field.full {
+  grid-column: 1 / -1;
+}
+
+#business-pulse .bp-field label {
+  color: var(--deep);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+#business-pulse .bp-field label span {
+  color: #9A6470;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+#business-pulse .bp-field input {
+  width: 100%;
+  min-height: 58px;
+  padding: 14px 17px;
+  border: 1px solid #D8DEE7;
+  border-radius: 10px;
+  outline: none;
+  background: #FFFEFC;
+  color: var(--ink);
+  font-size: 17px;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+#business-pulse .bp-field input:focus {
+  border-color: var(--navy);
+  box-shadow: 0 0 0 4px rgba(0,74,173,.09);
+}
+
+#business-pulse .bp-privacy-note {
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+#business-pulse .bp-button {
+  display: inline-flex;
+  min-height: 58px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 28px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--orange);
+  color: var(--deep);
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+#business-pulse .bp-button:hover {
+  transform: translateY(-2px);
+  background: var(--gold);
+  box-shadow: 0 10px 25px rgba(255,148,14,.22);
+}
+
+#business-pulse .bp-button:focus-visible,
+#business-pulse .bp-answer:focus-visible {
+  outline: 3px solid rgba(0,74,173,.45);
+  outline-offset: 4px;
+}
+
+#business-pulse .bp-contact-actions {
+  margin-top: 28px;
+}
+
+#business-pulse .bp-assessment {
+  display: none;
+}
+
+#business-pulse .bp-assessment.is-active {
+  display: block;
+  animation: bp-enter .5s ease both;
+}
+
+#business-pulse .bp-progress-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  margin: -20px 0 36px;
+  padding: 19px 0 17px;
+  background: rgba(255,249,242,.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(6,43,89,.09);
+}
+
+#business-pulse .bp-progress-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 15px;
+  color: var(--deep);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+#business-pulse .bp-progress-top span:last-child {
+  color: var(--navy);
+}
+
+#business-pulse .bp-progress-track {
+  height: 7px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #E4E9F0;
+}
+
+#business-pulse .bp-progress-fill {
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--navy), var(--orange));
+  transition: width .35s ease;
+}
+
+#business-pulse .bp-d-progress {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin-top: 19px;
+}
+
+#business-pulse .bp-d-step {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #8791A0;
+  font-size: 13px;
+  font-weight: 700;
+  transition: color .2s ease;
+}
+
+#business-pulse .bp-d-step .bp-d-number {
+  display: grid;
+  width: 29px;
+  height: 29px;
+  flex: 0 0 29px;
+  place-items: center;
+  border: 1px solid #D6DDE7;
+  border-radius: 50%;
+  background: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  transition: all .2s ease;
+}
+
+#business-pulse .bp-d-step.is-current {
+  color: var(--deep);
+}
+
+#business-pulse .bp-d-step.is-current .bp-d-number,
+#business-pulse .bp-d-step.is-done .bp-d-number {
+  border-color: var(--navy);
+  background: var(--navy);
+  color: white;
+}
+
+#business-pulse .bp-d-step.is-done {
+  color: var(--green);
+}
+
+#business-pulse .bp-assessment-heading {
+  max-width: 760px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+#business-pulse .bp-assessment-heading h2 {
+  margin-bottom: 12px;
+  font-size: clamp(31px, 4vw, 43px);
+  letter-spacing: -.04em;
+}
+
+#business-pulse .bp-assessment-heading p {
+  color: var(--muted);
+  font-size: 17px;
+}
+
+#business-pulse .bp-question-group {
+  margin: 0 0 35px;
+  padding: clamp(24px, 3.5vw, 40px);
+  border: 1px solid rgba(6,43,89,.1);
+  border-radius: 19px;
+  background: white;
+  box-shadow: 0 12px 35px rgba(6,43,89,.045);
+  scroll-margin-top: 175px;
+  animation: bp-enter .5s ease both;
+}
+
+#business-pulse .bp-group-head {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-bottom: 29px;
+  padding-bottom: 23px;
+  border-bottom: 1px solid var(--line);
+}
+
+#business-pulse .bp-group-number {
+  display: grid;
+  width: 55px;
+  height: 55px;
+  flex: 0 0 55px;
+  place-items: center;
+  border-radius: 16px;
+  background: var(--soft-blue);
+  color: var(--navy);
+  font-family: "Poppins", sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+#business-pulse .bp-question-group:nth-of-type(odd) .bp-group-number {
+  background: #FFF1E0;
+  color: #B96700;
+}
+
+#business-pulse .bp-group-head h3 {
+  margin-bottom: 5px;
+  font-size: 25px;
+}
+
+#business-pulse .bp-group-head p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+#business-pulse .bp-question {
+  padding: 0 0 27px;
+  margin-bottom: 26px;
+  border-bottom: 1px solid #EDF0F4;
+}
+
+#business-pulse .bp-question:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: 0;
+}
+
+#business-pulse .bp-question-title {
+  margin-bottom: 17px;
+  color: var(--deep);
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+#business-pulse .bp-question-number {
+  display: inline-block;
+  margin-right: 7px;
+  color: var(--orange);
+  font-weight: 800;
+}
+
+#business-pulse .bp-answers {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+#business-pulse .bp-answer {
+  position: relative;
+  display: flex;
+  min-height: 67px;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 8px;
+  border: 1px solid #DCE2EA;
+  border-radius: 10px;
+  background: #FFFEFC;
+  color: #4C5869;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.35;
+  transition: border-color .18s ease, background .18s ease, color .18s ease, transform .18s ease;
+}
+
+#business-pulse .bp-answer:hover {
+  transform: translateY(-2px);
+  border-color: var(--navy);
+  background: #F3F7FD;
+}
+
+#business-pulse .bp-answer.is-selected {
+  border: 2px solid var(--navy);
+  background: #EAF2FF;
+  color: var(--deep);
+  box-shadow: inset 0 0 0 1px rgba(0,74,173,.04);
+}
+
+#business-pulse .bp-answer .bp-answer-score {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--navy);
+  font-family: "Poppins", sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+#business-pulse .bp-answer.is-selected .bp-answer-score {
+  color: var(--orange);
+}
+
+#business-pulse .bp-assessment-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 35px;
+}
+
+#business-pulse .bp-back-button {
+  padding: 13px 5px;
+  border: 0;
+  background: transparent;
+  color: var(--navy);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+#business-pulse .bp-back-button:hover {
+  text-decoration: underline;
+}
+
+#business-pulse .bp-error {
+  display: none;
+  margin-top: 17px;
+  padding: 13px 16px;
+  border-radius: 9px;
+  background: #FFF0EE;
+  color: #A33227;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+#business-pulse .bp-error.is-visible {
+  display: block;
+}
+
+#business-pulse .bp-results {
+  display: none;
+  animation: bp-enter .65s ease both;
+}
+
+#business-pulse .bp-results.is-active {
+  display: block;
+}
+
+#business-pulse .bp-results-hero {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  align-items: center;
+  gap: 35px;
+  padding: clamp(30px, 5vw, 58px);
+  border-radius: 23px;
+  background:
+    radial-gradient(circle at 90% 15%, rgba(255,148,14,.18), transparent 27%),
+    linear-gradient(125deg, var(--midnight), var(--deep));
+  color: white;
+}
+
+#business-pulse .bp-results-hero h2 {
+  margin-bottom: 15px;
+  color: white;
+  font-size: clamp(33px, 4vw, 47px);
+  letter-spacing: -.045em;
+}
+
+#business-pulse .bp-results-hero p {
+  max-width: 610px;
+  color: rgba(255,255,255,.8);
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+#business-pulse .bp-results-kicker {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+#business-pulse .bp-score-ring {
+  position: relative;
+  display: grid;
+  width: 218px;
+  height: 218px;
+  place-items: center;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: conic-gradient(var(--orange) var(--score-angle, 0deg), rgba(255,255,255,.16) 0deg);
+  transition: background 1.1s ease;
+}
+
+#business-pulse .bp-score-ring::before {
+  position: absolute;
+  content: "";
+  inset: 12px;
+  border-radius: 50%;
+  background: var(--deep);
+}
+
+#business-pulse .bp-score-inside {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+#business-pulse .bp-score-inside strong {
+  display: block;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 53px;
+  font-weight: 700;
+  letter-spacing: -.06em;
+  line-height: 1.1;
+}
+
+#business-pulse .bp-score-inside span {
+  color: rgba(255,255,255,.78);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+#business-pulse .bp-result-band {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 8px 13px;
+  border: 1px solid rgba(255,255,255,.24);
+  border-radius: 30px;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+#business-pulse .bp-results-content {
+  padding-top: 52px;
+}
+
+#business-pulse .bp-results-content h3 {
+  margin-bottom: 12px;
+  font-size: 29px;
+  letter-spacing: -.035em;
+}
+
+#business-pulse .bp-results-lead {
+  margin-bottom: 28px !important;
+  color: var(--muted);
+  font-size: 17px;
+}
+
+#business-pulse .bp-score-list {
+  display: grid;
+  gap: 22px;
+  padding: 30px;
+  border: 1px solid rgba(6,43,89,.1);
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 10px 35px rgba(6,43,89,.04);
+}
+
+#business-pulse .bp-score-row-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 9px;
+  color: var(--deep);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+#business-pulse .bp-score-row-head strong {
+  color: var(--navy);
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+}
+
+#business-pulse .bp-score-bar {
+  height: 12px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #E9EDF3;
+}
+
+#business-pulse .bp-score-bar span {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--navy), var(--orange));
+  transition: width 1s cubic-bezier(.2,.7,.2,1);
+}
+
+#business-pulse .bp-insight-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 26px;
+}
+
+#business-pulse .bp-insight {
+  padding: 28px;
+  border-radius: 17px;
+  background: white;
+  border: 1px solid rgba(6,43,89,.1);
+}
+
+#business-pulse .bp-insight.is-strong {
+  background: #EFF7F2;
+  border-color: #D6EBDD;
+}
+
+#business-pulse .bp-insight.is-focus {
+  background: #FFF4E8;
+  border-color: #F5DFC5;
+}
+
+#business-pulse .bp-insight-label {
+  display: block;
+  margin-bottom: 11px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+#business-pulse .bp-insight h4 {
+  margin-bottom: 9px;
+  font-size: 23px;
+}
+
+#business-pulse .bp-insight p {
+  color: #596577;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+#business-pulse .bp-recommendations {
+  margin-top: 45px;
+}
+
+#business-pulse .bp-recommendation-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 22px;
+}
+
+#business-pulse .bp-recommendation {
+  display: flex;
+  gap: 14px;
+  padding: 21px;
+  border-bottom: 1px solid #E5E9EF;
+  background: rgba(255,255,255,.68);
+}
+
+#business-pulse .bp-recommendation-number {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  place-items: center;
+  border-radius: 11px;
+  background: var(--soft-blue);
+  color: var(--navy);
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+}
+
+#business-pulse .bp-recommendation strong {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--deep);
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+}
+
+#business-pulse .bp-recommendation p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+#business-pulse .bp-next-step {
+  margin-top: 45px;
+  padding: clamp(28px, 4vw, 44px);
+  border-radius: 20px;
+  background: var(--deep);
+  color: white;
+}
+
+#business-pulse .bp-next-step h3 {
+  margin-bottom: 12px;
+  color: white;
+  font-size: 30px;
+}
+
+#business-pulse .bp-next-step p {
+  max-width: 780px;
+  margin-bottom: 23px;
+  color: rgba(255,255,255,.8);
+  font-size: 17px;
+}
+
+#business-pulse .bp-next-step .bp-button {
+  background: var(--orange);
+}
+
+#business-pulse .bp-footer {
+  padding: 34px 0;
+  background: #F4EDE4;
+  color: #637084;
+  text-align: center;
+  font-size: 14px;
+}
+
+#business-pulse .bp-footer strong {
+  color: var(--deep);
+}
+
+#business-pulse .bp-hidden {
+  display: none !important;
+}
+
+@keyframes bp-enter {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 850px) {
+  #business-pulse .bp-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  #business-pulse .bp-hero-copy {
+    max-width: 700px;
+  }
+
+  #business-pulse .bp-hero-art {
+    min-height: 340px;
+  }
+
+  #business-pulse .bp-results-hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  #business-pulse .bp-results-hero p {
+    margin: 0 auto;
+  }
+
+  #business-pulse .bp-score-ring {
+    width: 195px;
+    height: 195px;
+  }
+
+  #business-pulse .bp-d-step {
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 620px) {
+  #business-pulse {
+    font-size: 16px;
+  }
+
+  #business-pulse .bp-shell {
+    width: min(100% - 32px, 1160px);
+  }
+
+  #business-pulse .bp-topbar {
+    padding: 16px 0;
+  }
+
+  #business-pulse .bp-hero {
+    padding: 56px 0 45px;
+  }
+
+  #business-pulse .bp-hero h1 {
+    font-size: clamp(39px, 11vw, 53px);
+  }
+
+  #business-pulse .bp-hero-description {
+    font-size: 17px;
+  }
+
+  #business-pulse .bp-hero-meta {
+    gap: 12px 18px;
+    font-size: 14px;
+  }
+
+  #business-pulse .bp-hero-art {
+    min-height: 300px;
+  }
+
+  #business-pulse .bp-pulse-orbit {
+    width: 265px;
+    height: 265px;
+  }
+
+  #business-pulse .bp-pulse-core {
+    width: 145px;
+    height: 145px;
+  }
+
+  #business-pulse .bp-pulse-core strong {
+    font-size: 32px;
+  }
+
+  #business-pulse .bp-orbit-point {
+    width: 45px;
+    height: 45px;
+    font-size: 14px;
+  }
+
+  #business-pulse .bp-orbit-point.one { top: 7px; left: 110px; }
+  #business-pulse .bp-orbit-point.two { top: 70px; right: -1px; }
+  #business-pulse .bp-orbit-point.three { right: 25px; bottom: 15px; }
+  #business-pulse .bp-orbit-point.four { bottom: 15px; left: 25px; }
+  #business-pulse .bp-orbit-point.five { top: 70px; left: -1px; }
+
+  #business-pulse .bp-orbit-caption {
+    right: -4px;
+    bottom: -4px;
+    font-size: 12px;
+  }
+
+  #business-pulse .bp-intro-strip-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  #business-pulse .bp-main {
+    padding: 52px 0 70px;
+  }
+
+  #business-pulse .bp-section-heading {
+    margin-bottom: 30px;
+  }
+
+  #business-pulse .bp-section-heading p {
+    font-size: 16px;
+  }
+
+  #business-pulse .bp-panel {
+    padding: 23px 19px;
+    border-radius: 16px;
+  }
+
+  #business-pulse .bp-fields {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  #business-pulse .bp-field.full {
+    grid-column: auto;
+  }
+
+  #business-pulse .bp-field input {
+    min-height: 55px;
+    font-size: 16px;
+  }
+
+  #business-pulse .bp-button {
+    width: 100%;
+  }
+
+  #business-pulse .bp-progress-wrap {
+    margin-top: -10px;
+  }
+
+  #business-pulse .bp-d-progress {
+    gap: 5px;
+  }
+
+  #business-pulse .bp-d-step {
+    font-size: 11px;
+  }
+
+  #business-pulse .bp-d-step .bp-d-number {
+    width: 27px;
+    height: 27px;
+    flex-basis: 27px;
+  }
+
+  #business-pulse .bp-question-group {
+    padding: 22px 17px;
+    margin-bottom: 22px;
+    border-radius: 15px;
+  }
+
+  #business-pulse .bp-group-head {
+    gap: 12px;
+    margin-bottom: 23px;
+  }
+
+  #business-pulse .bp-group-number {
+    width: 47px;
+    height: 47px;
+    flex-basis: 47px;
+    font-size: 19px;
+  }
+
+  #business-pulse .bp-group-head h3 {
+    font-size: 21px;
+  }
+
+  #business-pulse .bp-group-head p {
+    font-size: 13px;
+  }
+
+  #business-pulse .bp-question-title {
+    font-size: 17px;
+  }
+
+  #business-pulse .bp-answers {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  #business-pulse .bp-answer {
+    min-height: 52px;
+    justify-content: flex-start;
+    padding: 10px 14px;
+    text-align: left;
+    font-size: 15px;
+  }
+
+  #business-pulse .bp-answer .bp-answer-score {
+    display: inline-block;
+    min-width: 26px;
+    margin: 0 10px 0 0;
+    font-size: 16px;
+  }
+
+  #business-pulse .bp-assessment-actions {
+    align-items: stretch;
+    flex-direction: column-reverse;
+  }
+
+  #business-pulse .bp-back-button {
+    align-self: center;
+  }
+
+  #business-pulse .bp-insight-grid,
+  #business-pulse .bp-recommendation-list {
+    grid-template-columns: 1fr;
+  }
+
+  #business-pulse .bp-results-hero {
+    padding: 30px 21px;
+  }
+
+  #business-pulse .bp-results-hero h2 {
+    font-size: 34px;
+  }
+
+  #business-pulse .bp-score-list {
+    padding: 22px 17px;
+  }
+
+  #business-pulse .bp-score-row-head {
+    font-size: 15px;
+  }
+
+  #business-pulse .bp-insight {
+    padding: 23px;
+  }
+
+  #business-pulse .bp-next-step {
+    padding: 27px 21px;
+  }
+
+  #business-pulse .bp-next-step h3 {
+    font-size: 26px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #business-pulse *,
+  #business-pulse *::before,
+  #business-pulse *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="business-pulse">
+
+  <header class="bp-topbar">
+    <div class="bp-shell">
+      <div class="bp-brand">
+        <div class="bp-brand-mark">RB</div>
+        <div class="bp-brand-name">
+          Rebecca Bean Consulting
+          <span>A Bean's Dreams Company</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="bp-hero">
+    <div class="bp-shell bp-hero-grid">
+
+      <div class="bp-hero-copy">
+        <h1>How healthy is your <span>business?</span></h1>
+
+        <p class="bp-hero-description">
+          Running a business takes a lot of moving parts. The Business Pulse
+          Assessment helps you take a closer look at what's working, what's
+          getting in the way, and where a little improvement could make a
+          meaningful difference.
+        </p>
+
+        <div class="bp-hero-meta">
+          <div class="bp-meta-item">
+            <span class="bp-meta-dot"></span>
+            15 thoughtful questions
+          </div>
+          <div class="bp-meta-item">
+            <span class="bp-meta-dot"></span>
+            About 3–5 minutes
+          </div>
+          <div class="bp-meta-item">
+            <span class="bp-meta-dot"></span>
+            Personalized results
+          </div>
+        </div>
+      </div>
+
+      <div class="bp-hero-art" aria-hidden="true">
+        <div class="bp-pulse-orbit">
+          <div class="bp-pulse-core">
+            <strong>BP</strong>
+            <span>Business Pulse</span>
+          </div>
+          <div class="bp-orbit-point one">D</div>
+          <div class="bp-orbit-point two">D</div>
+          <div class="bp-orbit-point three">D</div>
+          <div class="bp-orbit-point four">D</div>
+          <div class="bp-orbit-point five">D</div>
+        </div>
+        <div class="bp-orbit-caption">Five dimensions. One clearer picture.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="bp-intro-strip">
+    <div class="bp-shell bp-intro-strip-inner">
+      <strong>A healthier business starts with a clearer picture.</strong>
+      <span>Honest answers. Useful insight. Practical next steps.</span>
+    </div>
+  </section>
+
+  <main class="bp-main">
+    <div class="bp-shell">
+
+      <!-- CONTACT INFORMATION -->
+      <section id="bp-contact-section">
+        <div class="bp-section-heading">
+          <h2>Let's take your business pulse.</h2>
+          <p>
+            First, tell us a little about your business. Your results will
+            appear on screen as soon as you complete the assessment.
+          </p>
+        </div>
+
+        <div class="bp-panel bp-contact-panel">
+          <div class="bp-panel-heading">
+            <h3>About you and your business</h3>
+            <p>Fields marked required must be completed.</p>
+          </div>
+
+          <form id="bp-lead-form">
+            <div class="bp-fields">
+
+              <div class="bp-field">
+                <label for="bp-name">Your name <span>*</span></label>
+                <input id="bp-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+              </div>
+
+              <div class="bp-field">
+                <label for="bp-email">Email address <span>*</span></label>
+                <input id="bp-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              </div>
+
+              <div class="bp-field">
+                <label for="bp-business">Business name <span>*</span></label>
+                <input id="bp-business" name="business" type="text" autocomplete="organization" placeholder="Your business name" required>
+              </div>
+
+              <div class="bp-field">
+                <label for="bp-phone">Phone number <span>(optional)</span></label>
+                <input id="bp-phone" name="phone" type="tel" autocomplete="tel" placeholder="Your phone number">
+              </div>
+
+              <div class="bp-field full">
+                <label for="bp-website">Business website <span>(optional)</span></label>
+                <input id="bp-website" name="website" type="url" placeholder="https://www.yourwebsite.com">
+              </div>
+
+            </div>
+
+            <p class="bp-privacy-note">
+              Your email address is used to identify your assessment and
+              provide your results. Completing this assessment does not
+              automatically subscribe you to marketing emails.
+            </p>
+
+            <div class="bp-contact-actions">
+              <button class="bp-button" type="submit">
+                Start My Assessment <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- ASSESSMENT -->
+      <section id="bp-assessment" class="bp-assessment">
+
+        <div class="bp-progress-wrap">
+          <div class="bp-shell">
+            <div class="bp-progress-top">
+              <span>Your Business Pulse</span>
+              <span id="bp-progress-count">0 of 15 answered</span>
+            </div>
+
+            <div class="bp-progress-track">
+              <div class="bp-progress-fill" id="bp-progress-fill"></div>
+            </div>
+
+            <div class="bp-d-progress" id="bp-d-progress">
+              <div class="bp-d-step" data-step="0">
+                <span class="bp-d-number">1</span><span>Discover</span>
+              </div>
+              <div class="bp-d-step" data-step="1">
+                <span class="bp-d-number">2</span><span>Diagnose</span>
+              </div>
+              <div class="bp-d-step" data-step="2">
+                <span class="bp-d-number">3</span><span>Design</span>
+              </div>
+              <div class="bp-d-step" data-step="3">
+                <span class="bp-d-number">4</span><span>Deliver</span>
+              </div>
+              <div class="bp-d-step" data-step="4">
+                <span class="bp-d-number">5</span><span>Develop</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bp-assessment-heading">
+          <h2>Let's look at the moving parts.</h2>
+          <p>
+            Choose the answer that best reflects how your business operates
+            today. There are no right or wrong answers.
+          </p>
+        </div>
+
+        <div id="bp-question-groups"></div>
+
+        <div class="bp-assessment-actions">
+          <button type="button" class="bp-back-button" id="bp-back-to-contact">
+            ← Back to my information
+          </button>
+
+          <button type="button" class="bp-button" id="bp-submit-assessment">
+            See My Business Pulse <span aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <div class="bp-error" id="bp-assessment-error" role="alert">
+          Please answer all 15 questions before viewing your results.
+        </div>
+
+      </section>
+
+      <!-- RESULTS -->
+      <section id="bp-results" class="bp-results">
+
+        <div class="bp-results-hero">
+          <div>
+            <span class="bp-results-kicker">Your Business Pulse Report</span>
+            <h2 id="bp-result-title">Your business snapshot</h2>
+            <p id="bp-result-intro">
+              Here's what your answers tell us about your business today.
+            </p>
+            <div class="bp-result-band" id="bp-result-band">Your overall result</div>
+          </div>
+
+          <div class="bp-score-ring" id="bp-score-ring">
+            <div class="bp-score-inside">
+              <strong id="bp-overall-score">0%</strong>
+              <span>Overall pulse</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bp-results-content">
+          <h3>Your five business dimensions</h3>
+          <p class="bp-results-lead">
+            Each dimension looks at a different part of how your business
+            works. Together, they give you a broader picture of its health.
+          </p>
+
+          <div class="bp-score-list" id="bp-score-list"></div>
+
+          <div class="bp-insight-grid">
+            <div class="bp-insight is-strong">
+              <span class="bp-insight-label">Your strongest dimension</span>
+              <h4 id="bp-strongest-title">Discover</h4>
+              <p id="bp-strongest-copy"></p>
+            </div>
+
+            <div class="bp-insight is-focus">
+              <span class="bp-insight-label">Your biggest opportunity</span>
+              <h4 id="bp-opportunity-title">Diagnose</h4>
+              <p id="bp-opportunity-copy"></p>
+            </div>
+          </div>
+
+          <div class="bp-recommendations">
+            <h3>Where to focus next</h3>
+            <p class="bp-results-lead">
+              These practical suggestions are based on the areas you identified
+              in your assessment.
+            </p>
+            <div class="bp-recommendation-list" id="bp-recommendation-list"></div>
+          </div>
+
+          <div class="bp-next-step">
+            <h3>A clearer picture is a powerful place to start.</h3>
+            <p id="bp-next-step-copy">
+              You don't have to change everything at once. Choose one area
+              where a practical improvement could make your work easier,
+              your systems stronger, or your customer experience better.
+            </p>
+            <a class="bp-button" href="https://beansdreams.org" target="_blank" rel="noopener">
+              Explore Rebecca Bean Consulting <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="bp-footer">
+    <div class="bp-shell">
+      <strong>Rebecca Bean Consulting</strong>
+      <p>Build a Smarter Business. Reclaim Your Time.</p>
+    </div>
+  </footer>
+
+  <!-- Hidden Google Forms response target -->
+  <iframe
+    name="bp-google-form-target"
+    id="bp-google-form-target"
+    title="Assessment submission"
+    style="display:none;width:0;height:0;border:0;"
+  ></iframe>
+
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  const root = document.getElementById("business-pulse");
+  if (!root) return;
+
+  /* =========================================================
+     GOOGLE FORMS CONNECTION
+     Existing form URL and entry IDs are preserved.
+  ========================================================= */
+
+  const GOOGLE_FORM_ACTION =
+    "https://docs.google.com/forms/d/e/1FAIpQLScYdj1br0Me_OslU7-UN1S-IdiwVei96Y8t7y58cZt8k0D2_w/formResponse";
+
+  const ENTRY = {
+    email: "1316087586",
+    assessmentId: "1761986132",
+    submissionDate: "763712535",
+    name: "722704682",
+    phone: "714027229",
+    businessName: "83745531",
+    website: "2085769296",
+
+    answers: [
+      "247954639",
+      "1780813673",
+      "1342281951",
+      "2024537848",
+      "876545309",
+      "396596823",
+      "113029959",
+      "1125129606",
+      "952172679",
+      "1020845978",
+      "2021120073",
+      "480971702",
+      "396328449",
+      "1177457240",
+      "5017587"
+    ],
+
+    sectionScores: {
+      discover: "1034147837",
+      diagnose: "1289714529",
+      design: "553732927",
+      deliver: "1936542160",
+      develop: "1711772789"
+    },
+
+    overallScore: "1210410941",
+    summary: "1089423988",
+
+    recommendations: {
+      discover: "368640795",
+      diagnose: "166311853",
+      design: "1477006821",
+      deliver: "2041044351",
+      develop: "1278832390"
+    },
+
+    strongest: "901336358",
+    biggestOpportunity: "1838521284",
+    recommendedServices: "1321986870",
+    sendMessage: "1710010352"
+  };
+
+  /* =========================================================
+     ASSESSMENT CONTENT
+     Current question order and existing three-question
+     groupings are retained to preserve spreadsheet mapping.
+  ========================================================= */
+
+  const scale = [
+    { value: 5, label: "Strongly Agree" },
+    { value: 4, label: "Agree" },
+    { value: 3, label: "Neither Agree nor Disagree" },
+    { value: 2, label: "Disagree" },
+    { value: 1, label: "Strongly Disagree" }
+  ];
+
+  const sections = [
+    {
+      key: "discover",
+      name: "Discover",
+      tagline: "Understand your business.",
+      description: "Look at how well you understand your business and its current position.",
+      questions: [
+        "I regularly assess what my business does well and where improvements are needed.",
+        "I regularly evaluate my business processes to identify inefficiencies.",
+        "I use business information and performance data to make informed decisions."
+      ],
+      recommendation:
+        "Set aside time to review how your business is performing. Identify what is working, where time or resources are being lost, and which information would help you make better decisions."
+    },
+    {
+      key: "diagnose",
+      name: "Diagnose",
+      tagline: "Find what's slowing you down.",
+      description: "Consider the systems, responsibilities, and tools behind your daily work.",
+      questions: [
+        "My business has organized systems and processes that keep daily operations running smoothly.",
+        "My responsibilities, workflows, and priorities are clearly defined.",
+        "I use technology and tools effectively to simplify business operations."
+      ],
+      recommendation:
+        "Look for recurring bottlenecks, unclear responsibilities, and tasks that take more effort than they should. Start with one process that could be simplified or better organized."
+    },
+    {
+      key: "design",
+      name: "Design",
+      tagline: "Create a practical plan.",
+      description: "Think about the quality, consistency, and experience your business delivers.",
+      questions: [
+        "My business consistently delivers quality products or services.",
+        "My team and I follow reliable processes to complete work efficiently.",
+        "My customers receive a consistent, professional experience."
+      ],
+      recommendation:
+        "Choose the customer or operational experience you most want to improve. Define what a good result looks like, then create a simple, repeatable process to support it."
+    },
+    {
+      key: "deliver",
+      name: "Deliver",
+      tagline: "Put solutions to work.",
+      description: "Consider how your goals, time, and customer-attraction efforts translate into action.",
+      questions: [
+        "I have clear business goals and measurable priorities.",
+        "I spend my time focusing on activities that move my business forward.",
+        "My business has a consistent strategy for attracting and converting new customers."
+      ],
+      recommendation:
+        "Turn your priorities into specific actions. Make room for important growth activities, review how new customers find you, and make the next step in your sales process clear."
+    },
+    {
+      key: "develop",
+      name: "Develop",
+      tagline: "Improve and grow.",
+      description: "Look at your business's ability to stand out, grow, and prepare for what's next.",
+      questions: [
+        "My business has a recognizable brand and stands out from competitors.",
+        "My business can grow without requiring me to personally manage every detail.",
+        "I have a clear plan for the future growth and long-term success of my business."
+      ],
+      recommendation:
+        "Think about what your business needs to become less dependent on you. Strengthen the way you communicate your value, document repeatable work, and make a realistic plan for future growth."
+    }
+  ];
+
+  const state = {
+    answers: Array(15).fill(null),
+    customer: null,
+    results: null
+  };
+
+  const contactSection = root.querySelector("#bp-contact-section");
+  const leadForm = root.querySelector("#bp-lead-form");
+  const assessmentSection = root.querySelector("#bp-assessment");
+  const resultsSection = root.querySelector("#bp-results");
+  const questionGroups = root.querySelector("#bp-question-groups");
+  const errorBox = root.querySelector("#bp-assessment-error");
+
+  /* =========================================================
+     BUILD QUESTION INTERFACE
+  ========================================================= */
+
+  function renderQuestions() {
+    let questionNumber = 0;
+
+    questionGroups.innerHTML = sections.map((section, sectionIndex) => {
+      const questionHTML = section.questions.map((question) => {
+        const index = questionNumber++;
+        const optionsHTML = scale.map(option => `
+          <button
+            type="button"
+            class="bp-answer"
+            data-question="${index}"
+            data-value="${option.value}"
+            aria-pressed="false"
+            aria-label="${option.value}: ${option.label}"
+          >
+            <span class="bp-answer-score">${option.value}</span>
+            <span>${option.label}</span>
+          </button>
+        `).join("");
+
+        return `
+          <div class="bp-question" data-question-block="${index}">
+            <div class="bp-question-title">
+              <span class="bp-question-number">${index + 1}.</span>${question}
+            </div>
+            <div class="bp-answers" role="group" aria-label="Answer for question ${index + 1}">
+              ${optionsHTML}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      return `
+        <section class="bp-question-group" id="bp-group-${section.key}">
+          <div class="bp-group-head">
+            <div class="bp-group-number">0${sectionIndex + 1}</div>
+            <div>
+              <h3>${section.name}</h3>
+              <p>${section.tagline}</p>
+            </div>
+          </div>
+          ${questionHTML}
+        </section>
+      `;
+    }).join("");
+
+    questionGroups.querySelectorAll(".bp-answer").forEach(button => {
+      button.addEventListener("click", () => {
+        const questionIndex = Number(button.dataset.question);
+        const value = Number(button.dataset.value);
+
+        state.answers[questionIndex] = value;
+
+        questionGroups
+          .querySelectorAll(`.bp-answer[data-question="${questionIndex}"]`)
+          .forEach(answerButton => {
+            const selected = Number(answerButton.dataset.value) === value;
+            answerButton.classList.toggle("is-selected", selected);
+            answerButton.setAttribute("aria-pressed", selected ? "true" : "false");
+          });
+
+        errorBox.classList.remove("is-visible");
+        updateProgress();
+      });
+    });
+  }
+
+  /* =========================================================
+     PROGRESS
+  ========================================================= */
+
+  function updateProgress() {
+    const answered = state.answers.filter(value => value !== null).length;
+    const percent = (answered / 15) * 100;
+
+    root.querySelector("#bp-progress-count").textContent =
+      `${answered} of 15 answered`;
+
+    root.querySelector("#bp-progress-fill").style.width = `${percent}%`;
+
+    const steps = root.querySelectorAll(".bp-d-step");
+
+    steps.forEach((step, index) => {
+      const start = index * 3;
+      const sectionAnswers = state.answers.slice(start, start + 3);
+      const complete = sectionAnswers.every(value => value !== null);
+      const current = !complete && (
+        sectionAnswers.some(value => value !== null) ||
+        (index === 0 && answered === 0) ||
+        state.answers.slice(0, start).every(value => value !== null)
+      );
+
+      step.classList.toggle("is-done", complete);
+      step.classList.toggle("is-current", current);
+    });
+  }
+
+  /* =========================================================
+     CONTACT DETAILS
+  ========================================================= */
+
+  leadForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    if (!leadForm.reportValidity()) return;
+
+    state.customer = {
+      name: root.querySelector("#bp-name").value.trim(),
+      email: root.querySelector("#bp-email").value.trim(),
+      business: root.querySelector("#bp-business").value.trim(),
+      phone: root.querySelector("#bp-phone").value.trim(),
+      website: root.querySelector("#bp-website").value.trim()
+    };
+
+    contactSection.classList.add("bp-hidden");
+    assessmentSection.classList.add("is-active");
+
+    updateProgress();
+
+    window.scrollTo({
+      top: root.getBoundingClientRect().top + window.scrollY,
+      behavior: "smooth"
+    });
+  });
+
+  root.querySelector("#bp-back-to-contact").addEventListener("click", function () {
+    assessmentSection.classList.remove("is-active");
+    contactSection.classList.remove("bp-hidden");
+
+    window.scrollTo({
+      top: contactSection.getBoundingClientRect().top + window.scrollY - 20,
+      behavior: "smooth"
+    });
+  });
+
+  /* =========================================================
+     SCORING AND INTERPRETATION
+  ========================================================= */
+
+  function getBand(percent) {
+    if (percent >= 85) {
+      return {
+        label: "Strong foundation",
+        title: "Your business has a strong pulse.",
+        intro:
+          "Your answers suggest that many important parts of your business are working well. The opportunity now is to protect those strengths while continuing to improve the areas that need attention."
+      };
+    }
+
+    if (percent >= 70) {
+      return {
+        label: "Building momentum",
+        title: "Your business has a good foundation to build on.",
+        intro:
+          "There are positive foundations in place, along with opportunities to make your business more consistent and effective. A few focused improvements could make a meaningful difference."
+      };
+    }
+
+    if (percent >= 50) {
+      return {
+        label: "Room to strengthen",
+        title: "Your business has opportunities worth exploring.",
+        intro:
+          "Your answers point to areas where more structure, clarity, or consistency could help. You do not need to tackle everything at once. Start with the changes that would remove the most friction."
+      };
+    }
+
+    return {
+      label: "Time for a closer look",
+      title: "Your business may be working harder than it needs to.",
+      intro:
+        "Your answers suggest that several parts of the business could benefit from attention. This is useful information, not a judgment. Understanding where things are getting difficult is the first step toward improving them."
+    };
+  }
+
+  function getDimensionInsight(section, percent) {
+    if (percent >= 85) {
+      return `${section.name} appears to be a strength in your business. Keep reviewing this area so your good practices remain useful as your business changes.`;
+    }
+
+    if (percent >= 70) {
+      return `${section.name} has a good foundation. Look for small improvements that could make this part of your business more reliable and consistent.`;
+    }
+
+    if (percent >= 50) {
+      return `${section.name} may benefit from more attention. Identify one recurring challenge in this area and decide what a practical improvement would look like.`;
+    }
+
+    return `${section.name} may be creating unnecessary friction. Take a closer look at what is not working and choose one issue to address first.`;
+  }
+
+  function calculateResults() {
+    const scores = sections.map((section, index) => {
+      const start = index * 3;
+      const raw = state.answers
+        .slice(start, start + 3)
+        .reduce((sum, value) => sum + value, 0);
+
+      return {
+        key: section.key,
+        name: section.name,
+        tagline: section.tagline,
+        raw: raw,
+        percent: Math.round((raw / 15) * 100),
+        recommendation: section.recommendation,
+        insight: getDimensionInsight(section, Math.round((raw / 15) * 100))
+      };
+    });
+
+    const total = state.answers.reduce((sum, value) => sum + value, 0);
+    const overallPercent = Math.round((total / 75) * 100);
+
+    const sorted = [...scores].sort((a, b) => b.percent - a.percent);
+    const strongest = sorted[0];
+    const opportunity = sorted[sorted.length - 1];
+
+    return {
+      scores,
+      total,
+      overallPercent,
+      strongest,
+      opportunity,
+      band: getBand(overallPercent)
+    };
+  }
+
+  /* =========================================================
+     GOOGLE FORMS SUBMISSION
+     Sends the existing fields to the existing linked Form.
+  ========================================================= */
+
+  function submitToGoogle(results) {
+    const iframe = root.querySelector("#bp-google-form-target");
+    const form = document.createElement("form");
+
+    form.method = "POST";
+    form.action = GOOGLE_FORM_ACTION;
+    form.target = iframe.name;
+    form.acceptCharset = "UTF-8";
+    form.style.display = "none";
+
+    const values = {};
+
+    function add(entryId, value) {
+      values[`entry.${entryId}`] = value === undefined || value === null ? "" : String(value);
+    }
+
+    const customer = state.customer;
+
+    add(ENTRY.email, customer.email);
+    add(ENTRY.assessmentId, `BP-${Date.now()}`);
+    add(ENTRY.submissionDate, new Date().toLocaleString());
+    add(ENTRY.name, customer.name);
+    add(ENTRY.phone, customer.phone);
+    add(ENTRY.businessName, customer.business);
+    add(ENTRY.website, customer.website);
+
+    state.answers.forEach((answer, index) => {
+      add(ENTRY.answers[index], answer);
+    });
+
+    results.scores.forEach(score => {
+      add(ENTRY.sectionScores[score.key], score.raw);
+      add(ENTRY.recommendations[score.key], score.recommendation);
+    });
+
+    add(ENTRY.overallScore, results.total);
+
+    const summary =
+      `Business Pulse Assessment for ${customer.business}\n` +
+      `Overall score: ${results.total} out of 75 (${results.overallPercent}%).\n` +
+      `Overall result: ${results.band.label}.\n` +
+      results.scores.map(score =>
+        `${score.name}: ${score.raw}/15 (${score.percent}%).`
+      ).join("\n");
+
+    add(ENTRY.summary, summary);
+    add(ENTRY.strongest, `${results.strongest.name} (${results.strongest.raw}/15, ${results.strongest.percent}%)`);
+    add(ENTRY.biggestOpportunity, `${results.opportunity.name} (${results.opportunity.raw}/15, ${results.opportunity.percent}%)`);
+
+    const services = getRecommendedServices(results);
+    add(ENTRY.recommendedServices, services);
+
+    add(
+      ENTRY.sendMessage,
+      "Business Pulse Assessment completed through the Rebecca Bean Consulting website."
+    );
+
+    Object.entries(values).forEach(([name, value]) => {
+      const input = document.createElement("input");
+      input.type = "hidden";
+      input.name = name;
+      input.value = value;
+      form.appendChild(input);
+    });
+
+    document.body.appendChild(form);
+    form.submit();
+
+    window.setTimeout(() => {
+      form.remove();
+    }, 2500);
+  }
+
+  /* =========================================================
+     SERVICE SUGGESTIONS
+  ========================================================= */
+
+  function getRecommendedServices(results) {
+    const suggestions = [];
+
+    results.scores.forEach(score => {
+      if (score.percent < 70) {
+        if (score.key === "discover") {
+          suggestions.push("Business review and planning");
+        }
+        if (score.key === "diagnose") {
+          suggestions.push("Business systems and process improvement");
+          suggestions.push("Automation and technology");
+        }
+        if (score.key === "design") {
+          suggestions.push("Website and customer experience improvement");
+        }
+        if (score.key === "deliver") {
+          suggestions.push("Marketing and lead follow-up");
+          suggestions.push("Productivity and workflow improvement");
+        }
+        if (score.key === "develop") {
+          suggestions.push("Business growth planning");
+          suggestions.push("Brand and online presence");
+        }
+      }
+    });
+
+    if (suggestions.length === 0) {
+      suggestions.push("Ongoing business improvement and growth planning");
+    }
+
+    return [...new Set(suggestions)].join("; ");
+  }
+
+  /* =========================================================
+     DISPLAY RESULTS
+  ========================================================= */
+
+  function renderResults(results) {
+    root.querySelector("#bp-result-title").textContent = results.band.title;
+    root.querySelector("#bp-result-intro").textContent = results.band.intro;
+    root.querySelector("#bp-result-band").textContent = results.band.label;
+    root.querySelector("#bp-overall-score").textContent = `${results.overallPercent}%`;
+
+    const ring = root.querySelector("#bp-score-ring");
+    ring.style.setProperty("--score-angle", `${results.overallPercent * 3.6}deg`);
+
+    const scoreList = root.querySelector("#bp-score-list");
+
+    scoreList.innerHTML = results.scores.map(score => `
+      <div class="bp-score-row">
+        <div class="bp-score-row-head">
+          <span>${score.name}</span>
+          <strong>${score.percent}% <span style="font-size:13px;font-weight:600;color:#778397;">(${score.raw}/15)</span></strong>
+        </div>
+        <div class="bp-score-bar">
+          <span data-width="${score.percent}%"></span>
+        </div>
+      </div>
+    `).join("");
+
+    root.querySelector("#bp-strongest-title").textContent =
+      results.strongest.name;
+
+    root.querySelector("#bp-strongest-copy").textContent =
+      results.strongest.insight;
+
+    root.querySelector("#bp-opportunity-title").textContent =
+      results.opportunity.name;
+
+    root.querySelector("#bp-opportunity-copy").textContent =
+      results.opportunity.insight;
+
+    const recommendations = [...results.scores].sort((a, b) => a.percent - b.percent);
+
+    root.querySelector("#bp-recommendation-list").innerHTML =
+      recommendations.map((score, index) => `
+        <div class="bp-recommendation">
+          <div class="bp-recommendation-number">${index + 1}</div>
+          <div>
+            <strong>${score.name}</strong>
+            <p>${score.recommendation}</p>
+          </div>
+        </div>
+      `).join("");
+
+    root.querySelector("#bp-next-step-copy").textContent =
+      `Your strongest area is ${results.strongest.name}. Your biggest opportunity is ${results.opportunity.name}. Consider starting with one practical improvement in ${results.opportunity.name.toLowerCase()}, then build from there.`;
+
+    // Animate the score bars after the results have appeared.
+    window.requestAnimationFrame(() => {
+      window.setTimeout(() => {
+        scoreList.querySelectorAll(".bp-score-bar span").forEach(bar => {
+          bar.style.width = bar.dataset.width;
+        });
+      }, 120);
+    });
+  }
+
+  /* =========================================================
+     COMPLETE ASSESSMENT
+  ========================================================= */
+
+  root.querySelector("#bp-submit-assessment").addEventListener("click", function () {
+    const missingIndex = state.answers.findIndex(value => value === null);
+
+    if (missingIndex !== -1) {
+      errorBox.classList.add("is-visible");
+
+      const missingQuestion = questionGroups.querySelector(
+        `[data-question-block="${missingIndex}"]`
+      );
+
+      if (missingQuestion) {
+        missingQuestion.scrollIntoView({
+          behavior: "smooth",
+          block: "center"
+        });
+      }
+
+      return;
+    }
+
+    errorBox.classList.remove("is-visible");
+
+    const button = this;
+    button.disabled = true;
+    button.textContent = "Preparing Your Results...";
+
+    const results = calculateResults();
+    state.results = results;
+
+    // Send the assessment to the existing Google Form / Sheet.
+    try {
+      submitToGoogle(results);
+    } catch (error) {
+      console.error("Google Forms submission error:", error);
+    }
+
+    renderResults(results);
+
+    assessmentSection.classList.remove("is-active");
+    resultsSection.classList.add("is-active");
+
+    window.scrollTo({
+      top: resultsSection.getBoundingClientRect().top + window.scrollY - 20,
+      behavior: "smooth"
+    });
+
+    button.disabled = false;
+    button.innerHTML = 'See My Business Pulse <span aria-hidden="true">→</span>';
+  });
+
+  /* =========================================================
+     INITIALIZE
+  ========================================================= */
+
+  renderQuestions();
+  updateProgress();
+
+})();
+</script>
+
+</body>
+</html>

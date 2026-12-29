@@ -219,7 +219,7 @@
   display: block; color: var(--rb-navy); font-size: 14px; margin-bottom: 6px;
 }
 #rb-contact-form .rb-contact-note span {
-  display: block; color: #666666; font-size: 13px; line-height: 1.7;
+  display: block; color: #666666; font-size: 15px; line-height: 1.7;
 }
 #rb-contact-form .rb-form-scene {
   position: relative; perspective: 1300px; padding: 10px 14px 18px 0;
@@ -278,7 +278,7 @@
   color: var(--rb-navy); font-size: 22px; font-weight: 700; letter-spacing: -.5px; margin: 0 0 6px;
 }
 #rb-contact-form .rb-form-heading p {
-  color: #777777; font-size: 13px; line-height: 1.6; margin: 0;
+  color: #777777; font-size: 15px; line-height: 1.6; margin: 0;
 }
 #rb-contact-form .rb-form-inner {
   padding: 0 16px 16px;

@@ -1,0 +1,722 @@
+/* =========================================================
+   REPUTATION & REVIEW SYSTEM — THANK YOU PAGE
+   Rebecca Bean Consulting
+   File: thank-you-onboarding-reviews-system.css
+   ========================================================= */
+
+#rbc-review-thankyou {
+  --rty-navy:#004AAD;
+  --rty-deep:#062653;
+  --rty-orange:#FF940E;
+  --rty-gold:#FEB803;
+  --rty-cream:#FFF9F2;
+  --rty-pale:#FFEBD2;
+  --rty-ink:#202B3A;
+  --rty-muted:#667085;
+  --rty-border:#E7EDF5;
+
+  width:100%;
+  overflow:hidden;
+  background:#fff;
+  color:var(--rty-ink);
+  font-family:'Open Sans',sans-serif;
+}
+
+#rbc-review-thankyou * {
+  box-sizing:border-box;
+}
+
+#rbc-review-thankyou h1,
+#rbc-review-thankyou h2,
+#rbc-review-thankyou h3 {
+  font-family:'Poppins',sans-serif;
+  margin:0;
+  line-height:1.2;
+}
+
+#rbc-review-thankyou p {
+  line-height:1.75;
+}
+
+#rbc-review-thankyou .rbc-ty-wrap {
+  width:min(1120px,92%);
+  margin:0 auto;
+}
+
+#rbc-review-thankyou .rbc-ty-eyebrow {
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  margin-bottom:17px;
+  color:var(--rty-navy);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+#rbc-review-thankyou .rbc-ty-eyebrow:before {
+  content:"";
+  width:27px;
+  height:3px;
+  border-radius:10px;
+  background:var(--rty-orange);
+}
+
+/* =========================================================
+   HERO / CONFIRMATION
+   ========================================================= */
+
+#rbc-review-thankyou .rbc-ty-hero {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  padding:85px 20px 95px;
+  text-align:center;
+  background:
+    radial-gradient(
+      ellipse at 15% 25%,
+      rgba(255,190,70,.19),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 85% 65%,
+      rgba(0,74,173,.12),
+      transparent 42%
+    ),
+    linear-gradient(135deg,#FFF9F2 0%,#FFFFFF 55%,#FFF0DC 100%);
+}
+
+#rbc-review-thankyou .rbc-ty-hero:before {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:420px;
+  height:420px;
+  top:-260px;
+  right:-120px;
+  border:1px solid rgba(0,74,173,.10);
+  border-radius:50%;
+  box-shadow:
+    0 0 0 45px rgba(0,74,173,.025),
+    0 0 0 90px rgba(0,74,173,.018);
+}
+
+#rbc-review-thankyou .rbc-ty-hero:after {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:340px;
+  height:340px;
+  bottom:-260px;
+  left:-120px;
+  border:1px solid rgba(255,148,14,.18);
+  border-radius:50%;
+  box-shadow:
+    0 0 0 40px rgba(255,148,14,.035),
+    0 0 0 80px rgba(255,148,14,.025);
+}
+
+#rbc-review-thankyou .rbc-ty-confirmation {
+  display:inline-flex;
+  align-items:center;
+  gap:11px;
+  padding:9px 17px 9px 9px;
+  margin-bottom:30px;
+  border:1px solid #D8EBDD;
+  border-radius:50px;
+  background:#F0F8F1;
+  color:#27623B;
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:.6px;
+  text-transform:uppercase;
+}
+
+#rbc-review-thankyou .rbc-ty-check {
+  display:grid;
+  place-items:center;
+  width:30px;
+  height:30px;
+  border-radius:50%;
+  background:#2D9953;
+  color:#fff;
+  font-size:18px;
+  font-weight:800;
+}
+
+#rbc-review-thankyou .rbc-ty-hero-content {
+  max-width:820px;
+  margin:0 auto;
+}
+
+#rbc-review-thankyou .rbc-ty-hero h1 {
+  color:var(--rty-deep);
+  font-size:clamp(48px,7vw,76px);
+  font-weight:800;
+  letter-spacing:-3px;
+}
+
+#rbc-review-thankyou .rbc-ty-hero h2 {
+  margin-top:12px;
+  color:var(--rty-navy);
+  font-size:clamp(25px,3.5vw,37px);
+  font-weight:700;
+  letter-spacing:-1px;
+}
+
+#rbc-review-thankyou .rbc-ty-lead {
+  max-width:720px;
+  margin:25px auto 28px;
+  color:#566477;
+  font-size:18px;
+}
+
+#rbc-review-thankyou .rbc-ty-membership {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+  padding:14px 22px;
+  border:1px solid #E9EDF3;
+  border-radius:10px;
+  background:#fff;
+  box-shadow:0 7px 22px rgba(15,43,75,.06);
+}
+
+#rbc-review-thankyou .rbc-ty-membership span {
+  color:#566477;
+  font-size:14px;
+  font-weight:700;
+}
+
+#rbc-review-thankyou .rbc-ty-membership strong {
+  color:var(--rty-navy);
+  font-family:'Poppins',sans-serif;
+  font-size:17px;
+  font-weight:800;
+}
+
+/* =========================================================
+   SECTION HEADINGS
+   ========================================================= */
+
+#rbc-review-thankyou .rbc-ty-section-heading {
+  max-width:740px;
+  margin:0 auto;
+  text-align:center;
+}
+
+#rbc-review-thankyou .rbc-ty-section-heading h2 {
+  color:var(--rty-deep);
+  font-size:clamp(30px,4vw,43px);
+  font-weight:800;
+  letter-spacing:-1.5px;
+}
+
+#rbc-review-thankyou .rbc-ty-section-heading > p {
+  margin:15px auto 0;
+  color:var(--rty-muted);
+  font-size:16px;
+}
+
+/* =========================================================
+   WHAT HAPPENS NEXT
+   ========================================================= */
+
+#rbc-review-thankyou .rbc-ty-next {
+  padding:90px 0 95px;
+  background:#fff;
+}
+
+#rbc-review-thankyou .rbc-ty-steps {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+  margin-top:48px;
+}
+
+#rbc-review-thankyou .rbc-ty-step {
+  position:relative;
+  padding:30px 27px 32px;
+  border:1px solid var(--rty-border);
+  border-radius:15px;
+  background:#fff;
+  box-shadow:0 10px 30px rgba(13,44,82,.055);
+  transition:transform .3s ease,box-shadow .3s ease;
+}
+
+#rbc-review-thankyou .rbc-ty-step:hover {
+  transform:translateY(-6px);
+  box-shadow:0 17px 36px rgba(13,44,82,.10);
+}
+
+#rbc-review-thankyou .rbc-ty-step-number {
+  display:grid;
+  place-items:center;
+  width:52px;
+  height:52px;
+  margin-bottom:23px;
+  border-radius:14px;
+  background:linear-gradient(135deg,var(--rty-navy),#1680DE);
+  color:#fff;
+  font-family:'Poppins',sans-serif;
+  font-size:20px;
+  font-weight:800;
+  box-shadow:0 8px 18px rgba(0,74,173,.18);
+}
+
+#rbc-review-thankyou .rbc-ty-step h3 {
+  margin-bottom:13px;
+  color:var(--rty-deep);
+  font-size:20px;
+  font-weight:700;
+}
+
+#rbc-review-thankyou .rbc-ty-step p {
+  margin:0;
+  color:var(--rty-muted);
+  font-size:15px;
+}
+
+/* =========================================================
+   ONBOARDING CTA
+   ========================================================= */
+
+#rbc-review-thankyou .rbc-ty-onboarding {
+  padding:5px 0 90px;
+  background:#fff;
+}
+
+#rbc-review-thankyou .rbc-ty-onboarding-panel {
+  position:relative;
+  display:grid;
+  grid-template-columns:1fr 190px;
+  align-items:center;
+  gap:35px;
+  overflow:hidden;
+  padding:48px 55px;
+  border-radius:19px;
+  background:linear-gradient(115deg,#062653 0%,#004AAD 100%);
+  color:#fff;
+  box-shadow:0 18px 42px rgba(0,52,118,.18);
+}
+
+#rbc-review-thankyou .rbc-ty-onboarding-panel:after {
+  content:"";
+  position:absolute;
+  width:320px;
+  height:320px;
+  top:-210px;
+  right:70px;
+  border:35px solid rgba(255,255,255,.055);
+  border-radius:50%;
+  pointer-events:none;
+}
+
+#rbc-review-thankyou .rbc-ty-onboarding-copy {
+  position:relative;
+  z-index:1;
+}
+
+#rbc-review-thankyou .rbc-ty-onboarding .rbc-ty-eyebrow {
+  color:#FFD58D;
+}
+
+#rbc-review-thankyou .rbc-ty-onboarding h2 {
+  max-width:650px;
+  color:#fff;
+  font-size:clamp(29px,4vw,42px);
+  font-weight:800;
+  letter-spacing:-1.3px;
+}
+
+#rbc-review-thankyou .rbc-ty-onboarding-copy p {
+  max-width:650px;
+  margin:17px 0 25px;
+  color:rgba(255,255,255,.84);
+  font-size:16px;
+}
+
+#rbc-review-thankyou .rbc-ty-button {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  padding:16px 25px;
+  border-radius:9px;
+  background:var(--rty-orange);
+  color:#17243A;
+  font-family:'Poppins',sans-serif;
+  font-size:14px;
+  font-weight:800;
+  text-decoration:none;
+  box-shadow:0 8px 20px rgba(255,148,14,.25);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+
+#rbc-review-thankyou .rbc-ty-button:hover {
+  transform:translateY(-4px);
+  box-shadow:0 13px 28px rgba(0,0,0,.22);
+}
+
+#rbc-review-thankyou .rbc-ty-button-arrow {
+  font-size:20px;
+  line-height:1;
+}
+
+#rbc-review-thankyou .rbc-ty-onboarding-icon {
+  position:relative;
+  z-index:1;
+  display:grid;
+  place-items:center;
+  width:160px;
+  height:160px;
+  margin:auto;
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:50%;
+  background:rgba(255,255,255,.10);
+}
+
+#rbc-review-thankyou .rbc-ty-onboarding-icon svg {
+  width:105px;
+  height:105px;
+  filter:drop-shadow(0 8px 12px rgba(0,0,0,.2));
+}
+
+/* =========================================================
+   BEFORE WE BEGIN
+   ========================================================= */
+
+#rbc-review-thankyou .rbc-ty-preparation {
+  padding:90px 0 95px;
+  background:#F5F8FC;
+}
+
+#rbc-review-thankyou .rbc-ty-prep-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+  margin-top:45px;
+}
+
+#rbc-review-thankyou .rbc-ty-prep-card {
+  padding:33px 32px;
+  border:1px solid #E6EDF5;
+  border-radius:15px;
+  background:#fff;
+  box-shadow:0 9px 28px rgba(13,44,82,.055);
+}
+
+#rbc-review-thankyou .rbc-ty-prep-icon {
+  display:grid;
+  place-items:center;
+  width:55px;
+  height:55px;
+  margin-bottom:22px;
+  border-radius:15px;
+}
+
+#rbc-review-thankyou .rbc-ty-prep-icon svg {
+  width:34px;
+  height:34px;
+}
+
+#rbc-review-thankyou .rbc-ty-icon-blue {
+  background:#EAF2FF;
+  color:var(--rty-navy);
+}
+
+#rbc-review-thankyou .rbc-ty-icon-orange {
+  background:#FFF0DF;
+  color:#C76B08;
+}
+
+#rbc-review-thankyou .rbc-ty-prep-card h3 {
+  margin-bottom:13px;
+  color:var(--rty-deep);
+  font-size:21px;
+  font-weight:700;
+}
+
+#rbc-review-thankyou .rbc-ty-prep-card > p {
+  margin:0 0 18px;
+  color:var(--rty-muted);
+  font-size:15px;
+}
+
+#rbc-review-thankyou .rbc-ty-prep-card ul {
+  display:grid;
+  gap:12px;
+  padding:18px 0 0;
+  margin:0;
+  border-top:1px solid #E9EDF3;
+  list-style:none;
+}
+
+#rbc-review-thankyou .rbc-ty-prep-card li {
+  position:relative;
+  padding-left:24px;
+  color:#435168;
+  font-size:14px;
+  line-height:1.65;
+}
+
+#rbc-review-thankyou .rbc-ty-prep-card li:before {
+  content:"✓";
+  position:absolute;
+  left:0;
+  top:0;
+  color:var(--rty-navy);
+  font-weight:900;
+}
+
+/* =========================================================
+   IMPORTANT NOTE
+   ========================================================= */
+
+#rbc-review-thankyou .rbc-ty-important {
+  display:flex;
+  align-items:flex-start;
+  gap:16px;
+  max-width:950px;
+  margin:28px auto 0;
+  padding:22px 25px;
+  border:1px solid #F2D6A9;
+  border-left:4px solid var(--rty-orange);
+  border-radius:10px;
+  background:#FFF8ED;
+}
+
+#rbc-review-thankyou .rbc-ty-important-icon {
+  display:grid;
+  place-items:center;
+  flex:0 0 28px;
+  width:28px;
+  height:28px;
+  border-radius:50%;
+  background:#FFE4BD;
+  color:#965000;
+  font-family:'Poppins',sans-serif;
+  font-size:17px;
+  font-weight:800;
+}
+
+#rbc-review-thankyou .rbc-ty-important p {
+  margin:0;
+  color:#67513A;
+  font-size:14px;
+}
+
+#rbc-review-thankyou .rbc-ty-important strong {
+  color:#8B4700;
+}
+
+/* =========================================================
+   CLOSING
+   ========================================================= */
+
+#rbc-review-thankyou .rbc-ty-closing {
+  position:relative;
+  overflow:hidden;
+  padding:85px 20px 90px;
+  text-align:center;
+  background:linear-gradient(110deg,#FFF1DF,#FFF9F2 55%,#FDE8C8);
+}
+
+#rbc-review-thankyou .rbc-ty-closing-mark {
+  display:grid;
+  place-items:center;
+  width:54px;
+  height:54px;
+  margin:0 auto 22px;
+  border-radius:16px;
+  background:#fff;
+  color:var(--rty-orange);
+  font-size:28px;
+  box-shadow:0 7px 20px rgba(0,0,0,.06);
+}
+
+#rbc-review-thankyou .rbc-ty-closing h2 {
+  color:var(--rty-deep);
+  font-size:clamp(32px,4vw,46px);
+  font-weight:800;
+  letter-spacing:-1.5px;
+}
+
+#rbc-review-thankyou .rbc-ty-closing > .rbc-ty-wrap > p {
+  max-width:700px;
+  margin:18px auto 25px;
+  color:var(--rty-muted);
+  font-size:17px;
+}
+
+#rbc-review-thankyou .rbc-ty-closing-tagline {
+  display:inline-block;
+  max-width:700px;
+  padding:13px 20px;
+  border:1px solid rgba(0,74,173,.12);
+  border-radius:9px;
+  background:rgba(255,255,255,.7);
+  color:var(--rty-navy);
+  font-size:14px;
+  font-weight:700;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media(max-width:850px) {
+  #rbc-review-thankyou .rbc-ty-steps {
+    grid-template-columns:1fr;
+    max-width:620px;
+    margin-left:auto;
+    margin-right:auto;
+  }
+
+  #rbc-review-thankyou .rbc-ty-step {
+    display:grid;
+    grid-template-columns:55px 1fr;
+    gap:18px;
+    align-items:start;
+  }
+
+  #rbc-review-thankyou .rbc-ty-step-number {
+    margin-bottom:0;
+  }
+
+  #rbc-review-thankyou .rbc-ty-onboarding-panel {
+    grid-template-columns:1fr 130px;
+    padding:40px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-onboarding-icon {
+    width:125px;
+    height:125px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-onboarding-icon svg {
+    width:85px;
+    height:85px;
+  }
+}
+
+@media(max-width:650px) {
+  #rbc-review-thankyou .rbc-ty-wrap {
+    width:90%;
+  }
+
+  #rbc-review-thankyou .rbc-ty-hero {
+    padding:65px 15px 70px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-confirmation {
+    margin-bottom:25px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-hero h1 {
+    font-size:48px;
+    letter-spacing:-2px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-lead {
+    font-size:16px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-membership {
+    flex-direction:column;
+    gap:5px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-next,
+  #rbc-review-thankyou .rbc-ty-preparation {
+    padding:70px 0;
+  }
+
+  #rbc-review-thankyou .rbc-ty-steps {
+    margin-top:35px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-step {
+    grid-template-columns:45px 1fr;
+    gap:14px;
+    padding:24px 20px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-step-number {
+    width:43px;
+    height:43px;
+    font-size:17px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-step h3 {
+    font-size:18px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-step p {
+    font-size:14px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-onboarding {
+    padding:0 0 70px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-onboarding-panel {
+    grid-template-columns:1fr;
+    padding:32px 25px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-onboarding h2 {
+    font-size:30px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-onboarding-copy p {
+    font-size:15px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-onboarding-icon {
+    display:none;
+  }
+
+  #rbc-review-thankyou .rbc-ty-button {
+    width:100%;
+  }
+
+  #rbc-review-thankyou .rbc-ty-prep-grid {
+    grid-template-columns:1fr;
+    gap:18px;
+    margin-top:35px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-prep-card {
+    padding:27px 23px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-important {
+    padding:19px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-closing {
+    padding:70px 20px;
+  }
+
+  #rbc-review-thankyou .rbc-ty-closing > .rbc-ty-wrap > p {
+    font-size:15px;
+  }
+}
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media(prefers-reduced-motion:reduce) {
+  #rbc-review-thankyou *,
+  #rbc-review-thankyou *:before,
+  #rbc-review-thankyou *:after {
+    scroll-behavior:auto!important;
+    transition:none!important;
+    animation:none!important;
+  }
+}

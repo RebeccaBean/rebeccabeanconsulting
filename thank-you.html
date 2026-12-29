@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Thank You | Rebecca Bean Consulting</title>
+
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- GLOBAL AND PAGE STYLES -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/offers.css">
+</head>
+
+<body>
+
+  <!-- SHARED HEADER -->
+  <div id="site-header"></div>
+
+  <!-- THANK YOU PAGE -->
+  <main id="rbc-thankyou">
+
+    <p class="rbc-tagline">
+      Helping busy small businesses simplify, organize, and reclaim their time.
+    </p>
+
+    <!-- HERO -->
+    <section class="rbc-hero">
+
+      <div class="rbc-hero-content">
+
+        <p class="rbc-eyebrow">
+          THANK YOU — YOUR INQUIRY IS IN
+        </p>
+
+        <h1>Your Next Step Toward a Smarter Business Starts Here.</h1>
+
+        <p>
+          Thank you for reaching out to Rebecca Bean Consulting.
+          Taking the time to explore ways to improve your business is an
+          important first step. I look forward to learning more about your
+          needs and how I may be able to help.
+        </p>
+
+      </div>
+
+      <div class="rbc-hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85"
+          alt="Business professionals working together"
+        >
+      </div>
+
+    </section>
+
+    <!-- NEXT STEPS -->
+    <section class="rbc-options">
+
+      <div class="rbc-section-intro">
+
+        <h2>What Happens Next?</h2>
+
+        <p>
+          You can schedule a conversation now, or sit tight while I review
+          your inquiry and follow up with you.
+        </p>
+
+      </div>
+
+      <div class="rbc-card-grid">
+
+        <!-- CONSULTATION CARD -->
+        <div class="rbc-card rbc-card-consultation">
+
+          <div class="rbc-card-icon" aria-hidden="true">
+            ☎
+          </div>
+
+          <h3>Let’s Talk First</h3>
+
+          <p>
+            Every business is different. Let’s have a conversation about
+            your goals, the challenges you’re facing, and where you’d like
+            your business to go.
+          </p>
+
+          <a
+            href="https://api.leadconnectorhq.com/widget/booking/oEBFuUwwr112ddf7bk34"
+            class="rbc-button"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Book My Free Consultation
+          </a>
+
+        </div>
+
+        <!-- FOLLOW-UP CARD -->
+        <div class="rbc-card rbc-card-growth">
+
+          <div class="rbc-card-icon" aria-hidden="true">
+            ✓
+          </div>
+
+          <h3>We’ll Be in Touch</h3>
+
+          <p>
+            Your inquiry has been submitted. I’ll review the information
+            you provided and follow up with you about the next steps.
+            There’s nothing else you need to do right now.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- SHARED FOOTER -->
+  <div id="site-footer"></div>
+
+  <!-- LOAD SHARED HEADER AND FOOTER -->
+  <script>
+    fetch('header.html')
+      .then(response => {
+        if (!response.ok) throw new Error('Header could not be loaded.');
+        return response.text();
+      })
+      .then(html => {
+        document.getElementById('site-header').innerHTML = html;
+      })
+      .catch(error => console.error(error));
+
+    fetch('footer.html')
+      .then(response => {
+        if (!response.ok) throw new Error('Footer could not be loaded.');
+        return response.text();
+      })
+      .then(html => {
+        document.getElementById('site-footer').innerHTML = html;
+      })
+      .catch(error => console.error(error));
+  </script>
+
+</body>
+</html>

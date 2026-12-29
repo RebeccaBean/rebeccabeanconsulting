@@ -1,0 +1,1017 @@
+
+/* =========================================================
+   REBECCA BEAN CONSULTING
+   SMART MISSED-CALL TEXT-BACK OFFER PAGE
+   ========================================================= */
+
+#rbc-missed-call {
+  --mc-navy: #004AAD;
+  --mc-deep: #062653;
+  --mc-deeper: #061B36;
+  --mc-orange: #FF940E;
+  --mc-gold: #FEB803;
+  --mc-cream: #FFF9F2;
+  --mc-pale: #FFEBD2;
+  --mc-ink: #222;
+  --mc-muted: #667085;
+  --mc-border: #E8E8E8;
+
+  font-family: 'Open Sans', sans-serif;
+  color: var(--mc-ink);
+  background: #fff;
+  overflow: hidden;
+}
+
+#rbc-missed-call *,
+#rbc-missed-call *::before,
+#rbc-missed-call *::after {
+  box-sizing: border-box;
+}
+
+#rbc-missed-call h1,
+#rbc-missed-call h2,
+#rbc-missed-call h3,
+#rbc-missed-call h4 {
+  font-family: 'Poppins', sans-serif;
+  margin-top: 0;
+}
+
+#rbc-missed-call p {
+  line-height: 1.75;
+}
+
+#rbc-missed-call a {
+  text-decoration: none;
+}
+
+#rbc-missed-call .mc-container {
+  width: min(1160px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+#rbc-missed-call .mc-hero {
+  position: relative;
+  padding: 86px 24px 94px;
+  background:
+    radial-gradient(
+      ellipse at 12% 15%,
+      rgba(255, 190, 70, .20),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 90% 75%,
+      rgba(0, 74, 173, .11),
+      transparent 40%
+    ),
+    linear-gradient(135deg, #FFF9F2 0%, #FFFFFF 58%, #FFF1DE 100%);
+}
+
+#rbc-missed-call .mc-hero-inner {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 70px;
+}
+
+#rbc-missed-call .mc-eyebrow {
+  display: inline-block;
+  color: var(--mc-navy);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+#rbc-missed-call .mc-hero h1 {
+  color: var(--mc-deep);
+  font-size: clamp(42px, 5.3vw, 65px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -2px;
+  margin-bottom: 24px;
+}
+
+#rbc-missed-call .mc-hero h1 span {
+  display: block;
+  color: var(--mc-navy);
+}
+
+#rbc-missed-call .mc-hero-description {
+  max-width: 580px;
+  font-size: 18px;
+  color: #505B6A;
+  margin: 0 0 25px;
+}
+
+#rbc-missed-call .mc-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--mc-deep);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+#rbc-missed-call .mc-note-check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--mc-orange);
+  color: #fff;
+  font-size: 16px;
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+#rbc-missed-call .mc-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 58px;
+  padding: 15px 25px;
+  border-radius: 9px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  transition:
+    transform .2s ease,
+    box-shadow .2s ease,
+    background .2s ease;
+}
+
+#rbc-missed-call .mc-button:hover {
+  transform: translateY(-2px);
+}
+
+#rbc-missed-call .mc-button-primary {
+  background: var(--mc-orange);
+  color: #fff;
+  box-shadow: 0 8px 22px rgba(255, 148, 14, .22);
+}
+
+#rbc-missed-call .mc-button-primary:hover {
+  background: #E98200;
+  box-shadow: 0 11px 26px rgba(255, 148, 14, .30);
+}
+
+#rbc-missed-call .mc-button-arrow {
+  font-size: 19px;
+  line-height: 1;
+}
+
+
+/* =========================================================
+   HERO PHONE VISUAL
+   ========================================================= */
+
+#rbc-missed-call .mc-hero-visual {
+  position: relative;
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#rbc-missed-call .mc-visual-card {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 370px);
+  padding: 30px 30px 32px;
+  border: 1px solid rgba(255,255,255,.9);
+  border-radius: 24px;
+  background: rgba(255,255,255,.96);
+  box-shadow: 0 24px 65px rgba(6, 38, 83, .12);
+}
+
+#rbc-missed-call .mc-phone-top {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 27px;
+}
+
+#rbc-missed-call .mc-phone-top span:first-child {
+  width: 35px;
+  height: 5px;
+  border-radius: 5px;
+  background: #D7DDE5;
+}
+
+#rbc-missed-call .mc-phone-top span:last-child {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #D7DDE5;
+}
+
+#rbc-missed-call .mc-call-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  margin-bottom: 22px;
+  border-radius: 20px;
+  background: var(--mc-pale);
+}
+
+#rbc-missed-call .mc-call-icon svg {
+  width: 42px;
+  height: 42px;
+  fill: none;
+  stroke: var(--mc-navy);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#rbc-missed-call .mc-visual-title {
+  color: var(--mc-deep);
+  font-family: 'Poppins', sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 22px;
+}
+
+#rbc-missed-call .mc-visual-title span {
+  display: block;
+  color: var(--mc-orange);
+}
+
+#rbc-missed-call .mc-message-bubble {
+  max-width: 95%;
+  padding: 13px 16px;
+  border-radius: 14px 14px 14px 3px;
+  background: #F0F4F9;
+  color: #3F4D60;
+  font-size: 12px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+#rbc-missed-call .mc-message-second {
+  max-width: 75%;
+  background: #E8F1FF;
+  color: var(--mc-navy);
+}
+
+#rbc-missed-call .mc-visual-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 24px;
+  color: var(--mc-navy);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+#rbc-missed-call .mc-visual-status span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #35A66B;
+}
+
+#rbc-missed-call .mc-visual-decoration {
+  position: absolute;
+  border-radius: 50%;
+}
+
+#rbc-missed-call .mc-decoration-one {
+  width: 130px;
+  height: 130px;
+  top: 5px;
+  right: 4px;
+  background: rgba(255, 190, 70, .35);
+}
+
+#rbc-missed-call .mc-decoration-two {
+  width: 90px;
+  height: 90px;
+  bottom: 0;
+  left: 0;
+  background: rgba(0, 74, 173, .13);
+}
+
+
+/* =========================================================
+   SECTION HEADINGS
+   ========================================================= */
+
+#rbc-missed-call .mc-section-heading {
+  max-width: 760px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+#rbc-missed-call .mc-section-heading .mc-eyebrow {
+  margin-bottom: 12px;
+}
+
+#rbc-missed-call .mc-section-heading h2 {
+  color: var(--mc-deep);
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  margin-bottom: 16px;
+}
+
+#rbc-missed-call .mc-section-heading p {
+  color: var(--mc-muted);
+  font-size: 16px;
+  margin: 0;
+}
+
+
+/* =========================================================
+   OFFER SECTION
+   ========================================================= */
+
+#rbc-missed-call .mc-offer-section {
+  padding: 88px 24px 100px;
+  background: #fff;
+}
+
+#rbc-missed-call .mc-offer-card {
+  max-width: 900px;
+  margin: 0 auto;
+  border: 1px solid var(--mc-border);
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 18px 55px rgba(6, 38, 83, .09);
+  overflow: hidden;
+}
+
+#rbc-missed-call .mc-offer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 34px 40px;
+  background: linear-gradient(110deg, #FFF9F2, #FFFFFF);
+  border-bottom: 1px solid var(--mc-border);
+}
+
+#rbc-missed-call .mc-offer-title {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+#rbc-missed-call .mc-offer-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 62px;
+  width: 62px;
+  height: 62px;
+  border-radius: 18px;
+  background: var(--mc-pale);
+}
+
+#rbc-missed-call .mc-offer-icon svg {
+  width: 36px;
+  height: 36px;
+  fill: none;
+  stroke: var(--mc-navy);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#rbc-missed-call .mc-offer-title h3 {
+  color: var(--mc-deep);
+  font-size: 21px;
+  font-weight: 800;
+  margin: 0 0 5px;
+}
+
+#rbc-missed-call .mc-offer-title p {
+  color: var(--mc-muted);
+  font-size: 13px;
+  margin: 0;
+}
+
+#rbc-missed-call .mc-exclusive-label {
+  flex: 0 0 auto;
+  padding: 9px 13px;
+  border-radius: 30px;
+  background: #FFF0D9;
+  color: #925200;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .7px;
+}
+
+
+/* =========================================================
+   INCLUDED FEATURES
+   ========================================================= */
+
+#rbc-missed-call .mc-includes {
+  padding: 34px 40px 35px;
+}
+
+#rbc-missed-call .mc-includes h4 {
+  color: var(--mc-deep);
+  font-size: 17px;
+  margin-bottom: 20px;
+}
+
+#rbc-missed-call .mc-includes ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 28px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#rbc-missed-call .mc-includes li {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  color: #465365;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+#rbc-missed-call .mc-includes li span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 21px;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background: #E9F4EC;
+  color: #26834B;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   PRICING
+   ========================================================= */
+
+#rbc-missed-call .mc-pricing {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  align-items: center;
+  gap: 25px;
+  padding: 34px 40px;
+  background: #F8FAFC;
+  border-top: 1px solid var(--mc-border);
+  border-bottom: 1px solid var(--mc-border);
+}
+
+#rbc-missed-call .mc-price-column {
+  text-align: center;
+}
+
+#rbc-missed-call .mc-price-label {
+  color: var(--mc-muted);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 9px;
+}
+
+#rbc-missed-call .mc-price-main {
+  color: var(--mc-deep);
+  font-family: 'Poppins', sans-serif;
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+#rbc-missed-call .mc-price-dollar {
+  font-size: 25px;
+  vertical-align: top;
+  margin-right: 2px;
+}
+
+#rbc-missed-call .mc-price-period {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+#rbc-missed-call .mc-price-description {
+  color: var(--mc-muted);
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+#rbc-missed-call .mc-price-divider {
+  width: 1px;
+  height: 95px;
+  background: #DDE2E9;
+}
+
+
+/* =========================================================
+   USAGE ALLOWANCE
+   ========================================================= */
+
+#rbc-missed-call .mc-usage {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 28px 40px 10px;
+  padding: 22px 24px;
+  border: 1px solid #DCE8F7;
+  border-radius: 13px;
+  background: #F5F9FF;
+}
+
+#rbc-missed-call .mc-usage-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 53px;
+  width: 53px;
+  height: 53px;
+  border-radius: 15px;
+  background: #E5EFFF;
+}
+
+#rbc-missed-call .mc-usage-icon svg {
+  width: 31px;
+  height: 31px;
+  fill: none;
+  stroke: var(--mc-navy);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#rbc-missed-call .mc-usage h4 {
+  color: var(--mc-deep);
+  font-size: 15px;
+  margin: 0 0 4px;
+}
+
+#rbc-missed-call .mc-usage p {
+  color: #536174;
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+
+/* =========================================================
+   PLAN NOTE
+   ========================================================= */
+
+#rbc-missed-call .mc-plan-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 18px 40px 10px;
+  padding: 16px 18px;
+  border-radius: 10px;
+  background: #FFF8ED;
+}
+
+#rbc-missed-call .mc-plan-note-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--mc-orange);
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+#rbc-missed-call .mc-plan-note p {
+  color: #5B4B37;
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+
+/* =========================================================
+   SERVICE DETAILS
+   ========================================================= */
+
+#rbc-missed-call .mc-service-details {
+  padding: 20px 40px 5px;
+}
+
+#rbc-missed-call .mc-service-details strong {
+  display: block;
+  color: var(--mc-deep);
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+#rbc-missed-call .mc-service-details p {
+  color: var(--mc-muted);
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+
+/* =========================================================
+   OFFER ACTION
+   ========================================================= */
+
+#rbc-missed-call .mc-offer-action {
+  padding: 30px 40px 38px;
+  text-align: center;
+}
+
+#rbc-missed-call .mc-checkout-button {
+  width: min(100%, 590px);
+}
+
+#rbc-missed-call .mc-billing-note {
+  max-width: 570px;
+  margin: 14px auto 18px;
+  color: var(--mc-muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+#rbc-missed-call .mc-decline-link {
+  display: inline-block;
+  color: #697586;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
+
+#rbc-missed-call .mc-decline-link:hover {
+  color: var(--mc-navy);
+}
+
+
+/* =========================================================
+   HOW IT WORKS
+   ========================================================= */
+
+#rbc-missed-call .mc-process-section {
+  padding: 90px 24px 100px;
+  background: var(--mc-cream);
+}
+
+#rbc-missed-call .mc-process-heading {
+  margin-bottom: 55px;
+}
+
+#rbc-missed-call .mc-process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+#rbc-missed-call .mc-process-card {
+  position: relative;
+  min-height: 285px;
+  padding: 35px 30px;
+  border: 1px solid #F0E5D8;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: 0 9px 28px rgba(6, 38, 83, .045);
+}
+
+#rbc-missed-call .mc-process-number {
+  position: absolute;
+  top: 25px;
+  right: 27px;
+  color: #D9E2EF;
+  font-family: 'Poppins', sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+#rbc-missed-call .mc-process-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  margin-bottom: 27px;
+  border-radius: 18px;
+  background: #FFF0D9;
+}
+
+#rbc-missed-call .mc-process-icon svg {
+  width: 36px;
+  height: 36px;
+  fill: none;
+  stroke: var(--mc-navy);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#rbc-missed-call .mc-process-card h3 {
+  color: var(--mc-deep);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+
+#rbc-missed-call .mc-process-card p {
+  color: var(--mc-muted);
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+
+/* =========================================================
+   CLOSING SECTION
+   ========================================================= */
+
+#rbc-missed-call .mc-closing-section {
+  position: relative;
+  padding: 80px 24px;
+  background:
+    radial-gradient(
+      ellipse at 90% 10%,
+      rgba(255, 190, 70, .18),
+      transparent 38%
+    ),
+    linear-gradient(120deg, #062653 0%, #004AAD 100%);
+  overflow: hidden;
+}
+
+#rbc-missed-call .mc-closing-content {
+  max-width: 740px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#rbc-missed-call .mc-closing-mark {
+  color: var(--mc-gold);
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+#rbc-missed-call .mc-closing-content h2 {
+  color: #fff;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+#rbc-missed-call .mc-closing-content h2 span {
+  display: block;
+  color: var(--mc-gold);
+}
+
+#rbc-missed-call .mc-closing-content p {
+  max-width: 600px;
+  margin: 0 auto 28px;
+  color: rgba(255,255,255,.85);
+  font-size: 16px;
+}
+
+#rbc-missed-call .mc-button-light {
+  background: #fff;
+  color: var(--mc-deep);
+  box-shadow: 0 8px 25px rgba(0,0,0,.15);
+}
+
+#rbc-missed-call .mc-button-light:hover {
+  background: var(--mc-pale);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  #rbc-missed-call .mc-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  #rbc-missed-call .mc-hero-copy {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  #rbc-missed-call .mc-hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  #rbc-missed-call .mc-hero-note {
+    justify-content: center;
+  }
+
+  #rbc-missed-call .mc-hero-visual {
+    min-height: 350px;
+  }
+
+  #rbc-missed-call .mc-process-grid {
+    gap: 16px;
+  }
+
+  #rbc-missed-call .mc-process-card {
+    padding: 28px 22px;
+  }
+
+  #rbc-missed-call .mc-offer-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  #rbc-missed-call .mc-container {
+    width: min(100% - 34px, 1160px);
+  }
+
+  #rbc-missed-call .mc-hero {
+    padding: 65px 17px 70px;
+  }
+
+  #rbc-missed-call .mc-hero h1 {
+    font-size: 42px;
+    letter-spacing: -1.4px;
+  }
+
+  #rbc-missed-call .mc-hero-description {
+    font-size: 16px;
+  }
+
+  #rbc-missed-call .mc-hero-visual {
+    min-height: 330px;
+  }
+
+  #rbc-missed-call .mc-visual-card {
+    padding: 27px 25px;
+  }
+
+  #rbc-missed-call .mc-offer-section,
+  #rbc-missed-call .mc-process-section {
+    padding: 65px 17px 75px;
+  }
+
+  #rbc-missed-call .mc-section-heading h2 {
+    font-size: 31px;
+  }
+
+  #rbc-missed-call .mc-offer-top {
+    padding: 27px 23px;
+  }
+
+  #rbc-missed-call .mc-offer-title {
+    align-items: flex-start;
+    gap: 13px;
+  }
+
+  #rbc-missed-call .mc-offer-icon {
+    flex-basis: 49px;
+    width: 49px;
+    height: 49px;
+    border-radius: 14px;
+  }
+
+  #rbc-missed-call .mc-offer-icon svg {
+    width: 29px;
+    height: 29px;
+  }
+
+  #rbc-missed-call .mc-offer-title h3 {
+    font-size: 18px;
+  }
+
+  #rbc-missed-call .mc-includes {
+    padding: 27px 23px;
+  }
+
+  #rbc-missed-call .mc-includes ul {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  #rbc-missed-call .mc-pricing {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 28px 20px;
+  }
+
+  #rbc-missed-call .mc-price-divider {
+    width: 100%;
+    height: 1px;
+  }
+
+  #rbc-missed-call .mc-price-main {
+    font-size: 43px;
+  }
+
+  #rbc-missed-call .mc-usage {
+    align-items: flex-start;
+    margin: 22px 23px 10px;
+    padding: 18px;
+  }
+
+  #rbc-missed-call .mc-usage-icon {
+    flex-basis: 44px;
+    width: 44px;
+    height: 44px;
+  }
+
+  #rbc-missed-call .mc-usage-icon svg {
+    width: 27px;
+    height: 27px;
+  }
+
+  #rbc-missed-call .mc-plan-note {
+    margin: 18px 23px 10px;
+  }
+
+  #rbc-missed-call .mc-service-details {
+    padding: 20px 23px 5px;
+  }
+
+  #rbc-missed-call .mc-offer-action {
+    padding: 25px 23px 32px;
+  }
+
+  #rbc-missed-call .mc-button {
+    width: 100%;
+    padding: 15px 17px;
+    font-size: 13px;
+  }
+
+  #rbc-missed-call .mc-process-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  #rbc-missed-call .mc-process-card {
+    min-height: auto;
+    padding: 29px 25px;
+  }
+
+  #rbc-missed-call .mc-closing-section {
+    padding: 65px 20px;
+  }
+
+  #rbc-missed-call .mc-closing-content h2 {
+    font-size: 32px;
+  }
+
+  #rbc-missed-call .mc-closing-content p {
+    font-size: 15px;
+  }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+  #rbc-missed-call .mc-button {
+    transition: none;
+  }
+
+  #rbc-missed-call .mc-button:hover {
+    transform: none;
+  }
+
+}
