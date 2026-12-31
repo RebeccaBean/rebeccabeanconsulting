@@ -250,10 +250,75 @@ section,
     </div>
 
     <div class="rb-smart-cta">
-      <a href="https://api.leadconnectorhq.com/widget/booking/oEBFuUwwr112ddf7bk34 ">
-        Work With SMART
-        <span class="arrow">→</span>
-      </a>
+      
+<!-- READY TO MAKE YOUR BUSINESS WORK BETTER -->
+<div class="rb-exp-cta" data-aos="fade-up">
+  <h3>Ready to Make Your Business Work Better?</h3>
+
+  <a
+    class="rb-button rb-button-gold rb-sweep"
+    href="#"
+    data-cal-link="r-b-cdlr3q/30min"
+    data-cal-namespace="30min"
+    data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
+  >
+    Start Smart. Book a Call
+    <span aria-hidden="true">→</span>
+  </a>
+</div>
+
+<!-- CAL.COM POP-UP INITIALIZATION -->
+<script type="text/javascript">
+(function (C, A, L) {
+  let p = function (a, ar) { a.q.push(ar); };
+  let d = C.document;
+
+  C.Cal = C.Cal || function () {
+    let cal = C.Cal;
+    let ar = arguments;
+
+    if (!cal.loaded) {
+      cal.ns = {};
+      cal.q = cal.q || [];
+      d.head.appendChild(d.createElement("script")).src = A;
+      cal.loaded = true;
+    }
+
+    if (ar[0] === L) {
+      const api = function () { p(api, arguments); };
+      const namespace = ar[1];
+      api.q = api.q || [];
+
+      if (typeof namespace === "string") {
+        cal.ns[namespace] = cal.ns[namespace] || api;
+        p(cal.ns[namespace], ar);
+        p(cal, ["initNamespace", namespace]);
+      } else {
+        p(cal, ar);
+      }
+
+      return;
+    }
+
+    p(cal, ar);
+  };
+})(window, "https://app.cal.com/embed/embed.js", "init");
+
+Cal("init", "30min", {
+  origin: "https://app.cal.com"
+});
+
+Cal.ns["30min"]("ui", {
+  cssVarsPerTheme: {
+    light: {
+      "cal-brand": "#FF940E"
+    }
+  },
+  hideEventTypeDetails: false,
+  layout: "month_view"
+});
+</script>
+
     </div>
 
   </div>
@@ -341,7 +406,7 @@ section,
                 business, and turns visitors into potential customers.
               </p>
 
-              <a class="rb-sc-link" href="https://offers.beansdreams.org/997-website-promo-with-subscription-page">
+              <a class="rb-sc-link" href="website-offer.html">
                 Build My Website <span>→</span>
               </a>
             </article>
@@ -362,7 +427,7 @@ section,
                 and build credibility with consistent review generation.
               </p>
 
-              <a class="rb-sc-link" href="https://offers.beansdreams.org/review-system">
+              <a class="rb-sc-link" href="business-boost.html">
                 Grow My Reputation <span>→</span>
               </a>
             </article>
@@ -404,7 +469,7 @@ section,
                 practical AI tools that reduce repetitive work.
               </p>
 
-              <a class="rb-sc-link" href="https://offers.beansdreams.org/ai-systems-service">
+              <a class="rb-sc-link" href="ai-systems-service.html">
                 Simplify with AI <span>→</span>
               </a>
             </article>

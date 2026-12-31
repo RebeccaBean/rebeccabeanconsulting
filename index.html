@@ -124,19 +124,64 @@
           </p>
 
 
-          <!-- DISCOVERY CALL -->
+        
+<!-- DISCOVERY CALL -->
+<a
+  class="rb-button rb-button-orange rb-hero-button"
+  href="#"
+  data-cal-link="r-b-cdlr3q/30min"
+  data-cal-namespace="30min"
+  data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
+>
+  Schedule a Discovery Call
+  <span aria-hidden="true">→</span>
+</a>
 
-          <a
-            class="rb-button rb-button-orange rb-hero-button"
-            href="https://api.leadconnectorhq.com/widget/booking/oEBFuUwwr112ddf7bk34"
-          >
+<!-- CAL.COM POP-UP -->
+<script type="text/javascript">
+(function (C, A, L) {
+  let p = function (a, ar) { a.q.push(ar); };
+  let d = C.document;
+  C.Cal = C.Cal || function () {
+    let cal = C.Cal;
+    let ar = arguments;
+    if (!cal.loaded) {
+      cal.ns = {};
+      cal.q = cal.q || [];
+      d.head.appendChild(d.createElement("script")).src = A;
+      cal.loaded = true;
+    }
+    if (ar[0] === L) {
+      const api = function () { p(api, arguments); };
+      const namespace = ar[1];
+      api.q = api.q || [];
+      if (typeof namespace === "string") {
+        cal.ns[namespace] = cal.ns[namespace] || api;
+        p(cal.ns[namespace], ar);
+        p(cal, ["initNamespace", namespace]);
+      } else {
+        p(cal, ar);
+      }
+      return;
+    }
+    p(cal, ar);
+  };
+})(window, "https://app.cal.com/embed/embed.js", "init");
 
-            Schedule a Discovery Call
+Cal("init", "30min", {
+  origin: "https://app.cal.com"
+});
 
-            <span aria-hidden="true">→</span>
-
-          </a>
-
+Cal.ns["30min"]("ui", {
+  cssVarsPerTheme: {
+    light: {
+      "cal-brand": "#FF940E"
+    }
+  },
+  hideEventTypeDetails: false,
+  layout: "month_view"
+});
+</script>
 
           <!-- BENEFITS -->
 
@@ -261,7 +306,7 @@
 
           <a
             class="rb-button rb-button-blue"
-            href="https://api.leadconnectorhq.com/widget/survey/dbgnQfGb53Njwr4WI0V3?notrack=true"
+            href="pulse-assessment.html"
           >
 
             Take Your Free 5D Business Pulse
@@ -528,7 +573,7 @@
       </p>
 
       <a
-        href="https://api.leadconnectorhq.com/widget/survey/dbgnQfGb53Njwr4WI0V3?notrack=true"
+        href="#consulting-options"
         class="rb-button rb-solution-button button-orange rb-sweep"
       >
         Get Started
@@ -569,7 +614,7 @@
       </p>
 
       <a
-        href="https://offers.beansdreams.org/997-website-promo-with-subscription-page"
+        href="https://www.beansdreams.org/website-offer"
         class="rb-button rb-solution-button button-blue rb-sweep"
       >
         View Website Plans
@@ -610,7 +655,7 @@
       </p>
 
       <a
-        href="smart-systems.html"
+        href="ai-systems-service.html"
         class="rb-button rb-solution-button button-purple rb-sweep"
       >
         Explore SMART Systems
@@ -906,18 +951,17 @@
             Let's find practical ways to simplify your business.
 
           </p>
-
-
-          <a
-            class="rb-button rb-button-orange"
-            href="https://api.leadconnectorhq.com/widget/booking/oEBFuUwwr112ddf7bk34"
-          >
-
-            Schedule a Discovery Call
-
-            <span aria-hidden="true">→</span>
-
-          </a>
+         
+<a
+  class="rb-button rb-button-orange"
+  href="#"
+  data-cal-link="r-b-cdlr3q/30min"
+  data-cal-namespace="30min"
+  data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
+>
+  Schedule a Discovery Call
+  <span aria-hidden="true">→</span>
+</a>
 
         </div>
 
@@ -996,7 +1040,7 @@
 
         <a
           class="rb-button rb-button-orange rb-cta-button rb-sweep"
-          href="https://api.leadconnectorhq.com/widget/form/tcy6mDB5m9j380mNOf7Q"
+          href="contact.html"
         >
 
           Get in Touch
