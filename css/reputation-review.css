@@ -1,0 +1,1152 @@
+/* =========================================
+   REPUTATION & REVIEW SYSTEM
+   ========================================= */
+
+#reputation-review {
+  --rr-navy: #004AAD;
+  --rr-deep: #08294D;
+  --rr-orange: #FF940E;
+  --rr-dark-orange: #D96B00;
+  --rr-gold: #FEB803;
+  --rr-cream: #FFF9F2;
+  --rr-ink: #222222;
+
+  font-family: 'Open Sans', sans-serif;
+  color: var(--rr-ink);
+  overflow: hidden;
+}
+
+#reputation-review * {
+  box-sizing: border-box;
+}
+
+#reputation-review h1,
+#reputation-review h2,
+#reputation-review h3 {
+  font-family: 'Poppins', sans-serif;
+}
+
+#reputation-review .rr-wrap {
+  width: min(1180px, 90%);
+  margin: 0 auto;
+}
+
+
+/* =========================================
+   BUTTONS
+   ========================================= */
+
+#reputation-review .rr-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 17px 27px;
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: 15px;
+  text-decoration: none;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+#reputation-review .rr-button:hover {
+  transform: translateY(-4px);
+}
+
+#reputation-review .rr-button-orange {
+  background: linear-gradient(135deg, #FFAA2B, #FF8500);
+  color: #17263A;
+  box-shadow: 0 10px 28px rgba(255,148,14,.3);
+}
+
+#reputation-review .rr-button-orange:hover {
+  box-shadow: 0 16px 35px rgba(255,148,14,.42);
+}
+
+#reputation-review .rr-button span {
+  font-size: 21px;
+  transition: transform .3s ease;
+}
+
+#reputation-review .rr-button:hover span {
+  transform: translateX(5px);
+}
+
+
+/* =========================================
+   HERO
+   ========================================= */
+
+#reputation-review .rr-hero {
+  position: relative;
+  min-height: 660px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 105px 6% 90px;
+  background:
+    radial-gradient(ellipse at 80% 20%, rgba(0,105,205,.38), transparent 36%),
+    radial-gradient(ellipse at 15% 90%, rgba(255,148,14,.13), transparent 35%),
+    linear-gradient(125deg, #071D37 0%, #0B315D 55%, #082344 100%);
+  color: #FFFFFF;
+}
+
+#reputation-review .rr-hero-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: .12;
+  background-image:
+    linear-gradient(rgba(255,255,255,.13) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.13) 1px, transparent 1px);
+  background-size: 55px 55px;
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
+}
+
+#reputation-review .rr-hero-orb {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: -1;
+  filter: blur(1px);
+}
+
+#reputation-review .rr-orb-one {
+  width: 430px;
+  height: 430px;
+  top: -170px;
+  right: -100px;
+  border: 1px solid rgba(255,255,255,.13);
+  box-shadow:
+    0 0 0 45px rgba(255,255,255,.025),
+    0 0 0 90px rgba(255,255,255,.018);
+  animation: rr-orbit 18s linear infinite;
+}
+
+#reputation-review .rr-orb-two {
+  width: 230px;
+  height: 230px;
+  bottom: -120px;
+  left: 8%;
+  background: radial-gradient(circle, rgba(255,148,14,.18), transparent 70%);
+  animation: rr-float 7s ease-in-out infinite;
+}
+
+#reputation-review .rr-hero-inner {
+  position: relative;
+  width: min(100%, 1000px);
+  margin: auto;
+  text-align: center;
+  z-index: 2;
+}
+
+#reputation-review .rr-brand {
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 35px;
+}
+
+#reputation-review .rr-special-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  color: #FFD078;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  margin-bottom: 25px;
+}
+
+#reputation-review .rr-special-label span {
+  width: 35px;
+  height: 1px;
+  background: var(--rr-orange);
+}
+
+#reputation-review .rr-hero h1 {
+  max-width: 1000px;
+  margin: 0 auto 25px;
+  font-size: clamp(39px, 5.5vw, 68px);
+  font-weight: 800;
+  line-height: 1.16;
+  letter-spacing: -2.5px;
+  color: #FFFFFF;
+}
+
+#reputation-review .rr-hero h1 span {
+  color: #FF940E;
+  background: linear-gradient(90deg, #FFB84D, #FF940E, #E97800);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#reputation-review .rr-hero-copy {
+  max-width: 690px;
+  margin: 0 auto 32px;
+  color: rgba(255,255,255,.83);
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+#reputation-review .rr-hero-points {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 17px;
+  margin-top: 45px;
+  color: rgba(255,255,255,.75);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
+#reputation-review .rr-hero-points i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--rr-orange);
+}
+
+
+/* =========================================
+   SECTION HEADINGS
+   ========================================= */
+
+#reputation-review .rr-section-heading {
+  max-width: 760px;
+  text-align: center;
+  margin: 0 auto 55px;
+}
+
+#reputation-review .rr-section-label {
+  color: #D96B00;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.2px;
+  margin-bottom: 17px;
+}
+
+#reputation-review .rr-section-heading h2,
+#reputation-review .rr-problem h2,
+#reputation-review .rr-benefit h2 {
+  font-size: clamp(31px, 4vw, 45px);
+  line-height: 1.22;
+  letter-spacing: -1.3px;
+  color: #142D49;
+  margin: 0 0 18px;
+}
+
+#reputation-review .rr-section-heading p {
+  color: #626D79;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* =========================================
+   PROBLEM SECTION
+   ========================================= */
+
+#reputation-review .rr-problem {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 75px;
+  padding-top: 115px;
+  padding-bottom: 115px;
+}
+
+#reputation-review .rr-problem h2 span {
+  color: #D96B00;
+}
+
+#reputation-review .rr-problem-content p {
+  color: #606B77;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 20px 0 0;
+}
+
+#reputation-review .rr-problem-visual {
+  position: relative;
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 70% 20%, rgba(255,148,14,.2), transparent 35%),
+    linear-gradient(145deg, #EDF4FC, #FFF5E8);
+  overflow: hidden;
+}
+
+#reputation-review .rr-review-window {
+  position: relative;
+  width: 75%;
+  max-width: 350px;
+  padding: 22px;
+  background: #FFFFFF;
+  border: 1px solid rgba(0,74,173,.09);
+  border-radius: 17px;
+  box-shadow: 0 25px 60px rgba(18,48,82,.15);
+  transform: rotate(-3deg);
+  animation: rr-window-float 6s ease-in-out infinite;
+}
+
+#reputation-review .rr-review-window-top {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 22px;
+}
+
+#reputation-review .rr-review-window-top span {
+  width: 7px;
+  height: 7px;
+  background: #D6DFE9;
+  border-radius: 50%;
+}
+
+#reputation-review .rr-review-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#reputation-review .rr-review-avatar {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #E9F1FC;
+  color: var(--rr-navy);
+  font-weight: 800;
+}
+
+#reputation-review .rr-review-profile strong {
+  display: block;
+  color: #18314D;
+  font-size: 13px;
+}
+
+#reputation-review .rr-review-profile small {
+  display: block;
+  color: #8995A3;
+  font-size: 10px;
+  margin-top: 3px;
+}
+
+#reputation-review .rr-stars {
+  color: #F5A900;
+  font-size: 23px;
+  letter-spacing: 3px;
+  margin: 20px 0;
+}
+
+#reputation-review .rr-review-lines span {
+  display: block;
+  height: 7px;
+  background: #E9EEF4;
+  border-radius: 10px;
+  margin-bottom: 9px;
+}
+
+#reputation-review .rr-review-lines span:nth-child(2) {
+  width: 85%;
+}
+
+#reputation-review .rr-review-lines span:nth-child(3) {
+  width: 62%;
+}
+
+#reputation-review .rr-review-tag {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #FFF1DB;
+  color: #A95B00;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+#reputation-review .rr-visual-badge {
+  position: absolute;
+  right: 3%;
+  bottom: 35px;
+  padding: 15px 19px;
+  background: #FFFFFF;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(18,48,82,.13);
+  transform: rotate(4deg);
+  animation: rr-float 5s ease-in-out infinite;
+}
+
+#reputation-review .rr-visual-badge span {
+  display: block;
+  color: #F5A900;
+  letter-spacing: 2px;
+  font-size: 15px;
+}
+
+#reputation-review .rr-visual-badge strong {
+  color: #18314D;
+  font-size: 11px;
+}
+
+
+/* =========================================
+   HOW IT WORKS
+   ========================================= */
+
+#reputation-review .rr-how {
+  padding: 110px 0 120px;
+  background: #F5F8FC;
+}
+
+#reputation-review .rr-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+#reputation-review .rr-step {
+  position: relative;
+  padding: 35px 30px;
+  background: #FFFFFF;
+  border: 1px solid #E7EDF4;
+  border-radius: 17px;
+  box-shadow: 0 12px 35px rgba(21,48,78,.05);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+#reputation-review .rr-step:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 45px rgba(21,48,78,.11);
+}
+
+#reputation-review .rr-step-number {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  color: #DCE6F1;
+  font-family: 'Poppins', sans-serif;
+  font-size: 29px;
+  font-weight: 800;
+}
+
+#reputation-review .rr-step-icon {
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 25px;
+  border-radius: 17px;
+  background: linear-gradient(145deg, #FFF0D9, #FFE0B2);
+}
+
+#reputation-review .rr-step-icon svg {
+  width: 29px;
+  height: 29px;
+  fill: none;
+  stroke: #D96B00;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#reputation-review .rr-step h3 {
+  color: #18314D;
+  font-size: 21px;
+  margin: 0 0 12px;
+}
+
+#reputation-review .rr-step p {
+  color: #65717D;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* =========================================
+   SERVICES / COLOR CARDS
+   ========================================= */
+
+#reputation-review .rr-services {
+  padding: 115px 0 125px;
+  background: #FFFFFF;
+}
+
+#reputation-review .rr-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  align-items: stretch;
+}
+
+#reputation-review .rr-card {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  overflow: hidden;
+  padding: 34px 30px 38px;
+  border-radius: 21px;
+  color: #FFFFFF;
+  box-shadow: 0 18px 40px rgba(15,35,60,.15);
+  transition:
+    transform .4s cubic-bezier(.2,.8,.2,1),
+    box-shadow .4s ease;
+}
+
+#reputation-review .rr-card:hover {
+  transform: translateY(-11px);
+  box-shadow: 0 28px 55px rgba(15,35,60,.23);
+}
+
+#reputation-review .rr-card::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  opacity: .75;
+  pointer-events: none;
+}
+
+#reputation-review .rr-card::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 230px;
+  height: 230px;
+  top: -125px;
+  right: -100px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 22px rgba(255,255,255,.035),
+    0 0 0 45px rgba(255,255,255,.025);
+  transition: transform .7s ease;
+}
+
+#reputation-review .rr-card:hover::after {
+  transform: scale(1.25) rotate(20deg);
+}
+
+#reputation-review .rr-card-orange {
+  background: linear-gradient(145deg, #FF9D22 0%, #F17B00 55%, #C95700 100%);
+}
+
+#reputation-review .rr-card-orange::before {
+  background:
+    radial-gradient(circle at 90% 5%, rgba(255,255,255,.23), transparent 34%),
+    linear-gradient(125deg, transparent 45%, rgba(105,40,0,.13));
+}
+
+#reputation-review .rr-card-blue {
+  background: linear-gradient(145deg, #2475C8 0%, #0752A6 55%, #063575 100%);
+}
+
+#reputation-review .rr-card-blue::before {
+  background:
+    radial-gradient(circle at 90% 5%, rgba(255,255,255,.2), transparent 35%),
+    linear-gradient(125deg, transparent 45%, rgba(0,15,65,.2));
+}
+
+#reputation-review .rr-card-gold {
+  background: linear-gradient(145deg, #F5C13D 0%, #D99A08 55%, #A96A00 100%);
+}
+
+#reputation-review .rr-card-gold::before {
+  background:
+    radial-gradient(circle at 90% 5%, rgba(255,255,255,.25), transparent 35%),
+    linear-gradient(125deg, transparent 45%, rgba(95,52,0,.15));
+}
+
+#reputation-review .rr-card-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 34px;
+}
+
+#reputation-review .rr-icon {
+  width: 67px;
+  height: 67px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 19px;
+  background: rgba(255,255,255,.18);
+  border: 1px solid rgba(255,255,255,.38);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.24),
+    0 8px 20px rgba(0,0,0,.1);
+  backdrop-filter: blur(8px);
+  transition: transform .4s ease, background .4s ease;
+}
+
+#reputation-review .rr-card:hover .rr-icon {
+  transform: translateY(-4px) rotate(-5deg);
+  background: rgba(255,255,255,.27);
+}
+
+#reputation-review .rr-icon svg {
+  width: 31px;
+  height: 31px;
+  fill: none;
+  stroke: #FFFFFF;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#reputation-review .rr-card-number {
+  color: rgba(255,255,255,.45);
+  font-family: 'Poppins', sans-serif;
+  font-size: 34px;
+  font-weight: 800;
+}
+
+#reputation-review .rr-card-content {
+  position: relative;
+  z-index: 1;
+}
+
+#reputation-review .rr-card h3 {
+  color: #FFFFFF;
+  font-size: 23px;
+  line-height: 1.3;
+  margin: 0 0 15px;
+}
+
+#reputation-review .rr-card p {
+  color: rgba(255,255,255,.91);
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0 0 24px;
+}
+
+#reputation-review .rr-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#reputation-review .rr-card li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 13px;
+  color: #FFFFFF;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+#reputation-review .rr-card li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+
+#reputation-review .rr-card-decoration {
+  position: absolute;
+  z-index: 0;
+  width: 150px;
+  height: 150px;
+  right: -80px;
+  bottom: -90px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.1);
+  filter: blur(1px);
+}
+
+
+/* =========================================
+   BENEFIT SECTION
+   ========================================= */
+
+#reputation-review .rr-benefit {
+  padding: 110px 0;
+  background: #FFF9F2;
+}
+
+#reputation-review .rr-benefit-inner {
+  width: min(1120px, 90%);
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 75px;
+  align-items: center;
+}
+
+#reputation-review .rr-benefit-copy p {
+  color: #626D79;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 18px 0;
+}
+
+#reputation-review .rr-text-link {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 12px;
+  color: #C96700;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+#reputation-review .rr-text-link span {
+  font-size: 20px;
+  transition: transform .3s ease;
+}
+
+#reputation-review .rr-text-link:hover span {
+  transform: translateX(6px);
+}
+
+#reputation-review .rr-benefit-visual {
+  position: relative;
+  min-height: 360px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+#reputation-review .rr-benefit-circle {
+  position: absolute;
+  border-radius: 50%;
+}
+
+#reputation-review .rr-circle-one {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(145deg, #FFE6C3, #FFD18B);
+  animation: rr-pulse 5s ease-in-out infinite;
+}
+
+#reputation-review .rr-circle-two {
+  width: 230px;
+  height: 230px;
+  border: 1px solid rgba(217,107,0,.3);
+  box-shadow: 0 0 0 25px rgba(255,148,14,.05);
+}
+
+#reputation-review .rr-rating-card {
+  position: relative;
+  z-index: 2;
+  width: 250px;
+  padding: 34px 25px;
+  border-radius: 18px;
+  text-align: center;
+  background: #FFFFFF;
+  box-shadow: 0 25px 55px rgba(75,52,20,.14);
+  transform: rotate(-4deg);
+  animation: rr-window-float 6s ease-in-out infinite;
+}
+
+#reputation-review .rr-rating-stars {
+  color: #F2A900;
+  font-size: 27px;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+#reputation-review .rr-rating-card strong {
+  display: block;
+  color: #173451;
+  font-family: 'Poppins', sans-serif;
+  font-size: 17px;
+}
+
+#reputation-review .rr-rating-card span {
+  display: block;
+  margin-top: 7px;
+  color: #788492;
+  font-size: 13px;
+}
+
+#reputation-review .rr-floating-star {
+  position: absolute;
+  top: 40px;
+  right: 15%;
+  color: #FF940E;
+  font-size: 38px;
+  animation: rr-float 4s ease-in-out infinite;
+}
+
+#reputation-review .rr-floating-star-two {
+  top: auto;
+  right: auto;
+  bottom: 45px;
+  left: 13%;
+  color: #D99A08;
+  font-size: 26px;
+  animation-delay: 1.2s;
+}
+
+
+/* =========================================
+   PRICING
+   ========================================= */
+
+#reputation-review .rr-pricing {
+  position: relative;
+  overflow: hidden;
+  padding: 115px 6%;
+  text-align: center;
+  color: #FFFFFF;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(0,112,220,.3), transparent 40%),
+    linear-gradient(135deg, #071D37, #0B315D 60%, #061A32);
+}
+
+#reputation-review .rr-pricing::before,
+#reputation-review .rr-pricing::after {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+#reputation-review .rr-pricing::before {
+  top: -230px;
+  left: -120px;
+  box-shadow: 0 0 0 35px rgba(255,255,255,.02);
+}
+
+#reputation-review .rr-pricing::after {
+  right: -150px;
+  bottom: -240px;
+  box-shadow: 0 0 0 35px rgba(255,255,255,.02);
+}
+
+#reputation-review .rr-pricing-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 730px;
+  margin: auto;
+  padding: 50px 35px;
+  border: 1px solid rgba(255,255,255,.13);
+  border-radius: 24px;
+  background: rgba(255,255,255,.055);
+  box-shadow: 0 25px 65px rgba(0,0,0,.2);
+  backdrop-filter: blur(10px);
+}
+
+#reputation-review .rr-pricing .rr-section-label {
+  color: #FFB84D;
+}
+
+#reputation-review .rr-pricing h2 {
+  color: #FFFFFF;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.25;
+  margin: 0 0 17px;
+}
+
+#reputation-review .rr-pricing-inner > p {
+  max-width: 550px;
+  margin: 0 auto;
+  color: rgba(255,255,255,.78);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+#reputation-review .rr-price {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  margin: 30px 0 25px;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(60px, 8vw, 85px);
+  font-weight: 800;
+  letter-spacing: -4px;
+}
+
+#reputation-review .rr-price-dollar {
+  align-self: flex-start;
+  margin-top: 14px;
+  margin-right: 3px;
+  color: #FFAD38;
+  font-size: 35px;
+}
+
+#reputation-review .rr-price-period {
+  margin-left: 10px;
+  color: rgba(255,255,255,.65);
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+#reputation-review .rr-price-divider {
+  width: 100%;
+  height: 1px;
+  margin: 25px 0;
+  background: rgba(255,255,255,.15);
+}
+
+#reputation-review .rr-price-includes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 0 auto 35px;
+  text-align: left;
+}
+
+#reputation-review .rr-price-includes span {
+  color: rgba(255,255,255,.9);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+#reputation-review .rr-price-includes span::first-letter {
+  color: #FFB84D;
+}
+
+#reputation-review .rr-price-note {
+  margin-top: 22px;
+  color: rgba(255,255,255,.58);
+  font-size: 11px;
+}
+
+
+/* =========================================
+   FINAL CTA
+   ========================================= */
+
+#reputation-review .rr-bottom {
+  padding: 95px 6%;
+  background: #FFF9F2;
+  text-align: center;
+}
+
+#reputation-review .rr-bottom-inner {
+  max-width: 760px;
+  margin: auto;
+}
+
+#reputation-review .rr-bottom-mark {
+  margin-bottom: 18px;
+  color: #D96B00;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+#reputation-review .rr-bottom h2 {
+  color: #142D49;
+  font-size: clamp(32px, 4vw, 45px);
+  line-height: 1.25;
+  margin: 0 0 18px;
+}
+
+#reputation-review .rr-bottom p {
+  max-width: 620px;
+  margin: 0 auto 30px;
+  color: #65717D;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+
+/* =========================================
+   ANIMATIONS
+   ========================================= */
+
+@keyframes rr-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-13px);
+  }
+}
+
+@keyframes rr-window-float {
+  0%, 100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(-1deg);
+  }
+}
+
+@keyframes rr-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rr-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.06);
+  }
+}
+
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 950px) {
+
+  #reputation-review .rr-problem,
+  #reputation-review .rr-benefit-inner {
+    gap: 40px;
+  }
+
+  #reputation-review .rr-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  #reputation-review .rr-card:last-child {
+    grid-column: 1 / -1;
+    max-width: 600px;
+    width: 100%;
+    justify-self: center;
+  }
+}
+
+@media (max-width: 760px) {
+
+  #reputation-review .rr-hero {
+    min-height: auto;
+    padding: 100px 6% 75px;
+  }
+
+  #reputation-review .rr-brand {
+    margin-bottom: 28px;
+  }
+
+  #reputation-review .rr-hero h1 {
+    letter-spacing: -1.5px;
+  }
+
+  #reputation-review .rr-hero-copy {
+    font-size: 16px;
+  }
+
+  #reputation-review .rr-hero-points {
+    gap: 12px;
+    font-size: 10px;
+  }
+
+  #reputation-review .rr-problem {
+    grid-template-columns: 1fr;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    gap: 35px;
+  }
+
+  #reputation-review .rr-problem-visual {
+    min-height: 310px;
+  }
+
+  #reputation-review .rr-how,
+  #reputation-review .rr-services {
+    padding: 80px 0;
+  }
+
+  #reputation-review .rr-steps,
+  #reputation-review .rr-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #reputation-review .rr-card:last-child {
+    grid-column: auto;
+    max-width: none;
+  }
+
+  #reputation-review .rr-benefit {
+    padding: 80px 0;
+  }
+
+  #reputation-review .rr-benefit-inner {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  #reputation-review .rr-benefit-visual {
+    min-height: 310px;
+  }
+
+  #reputation-review .rr-pricing {
+    padding: 80px 5%;
+  }
+
+  #reputation-review .rr-pricing-inner {
+    padding: 38px 22px;
+  }
+
+  #reputation-review .rr-price-includes {
+    grid-template-columns: 1fr;
+    max-width: 290px;
+  }
+
+  #reputation-review .rr-bottom {
+    padding: 75px 6%;
+  }
+}
+
+@media (max-width: 420px) {
+
+  #reputation-review .rr-special-label {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  #reputation-review .rr-hero h1 {
+    font-size: 37px;
+  }
+
+  #reputation-review .rr-button {
+    padding: 15px 19px;
+    font-size: 13px;
+  }
+
+  #reputation-review .rr-card {
+    padding: 28px 24px 32px;
+  }
+
+  #reputation-review .rr-price {
+    font-size: 65px;
+  }
+}
+
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  #reputation-review *,
+  #reputation-review *::before,
+  #reputation-review *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

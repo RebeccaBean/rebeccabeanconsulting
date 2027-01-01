@@ -1,0 +1,564 @@
+
+/* Rebecca Bean Consulting — Special Offer page */
+
+#special-offer {
+  --so-navy: #004AAD;
+  --so-orange: #FF940E;
+  --so-gold: #FEB803;
+  --so-cream: #FFF9F2;
+  --so-ink: #202A38;
+  --so-muted: #657184;
+
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+  color: var(--so-ink);
+  font-family: 'Poppins', 'Open Sans', Arial, sans-serif;
+}
+
+#special-offer *,
+#special-offer *::before,
+#special-offer *::after {
+  box-sizing: border-box;
+}
+
+#special-offer .so-wrap {
+  width: 92%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* HERO */
+
+#special-offer .so-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 112px 24px 76px;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(
+    120deg,
+    #062D65 0%,
+    #004AAD 65%,
+    #1264BB 100%
+  );
+}
+
+#special-offer .so-hero::before {
+  content: '';
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  top: -310px;
+  right: -100px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 35px rgba(255,255,255,.035),
+    0 0 0 75px rgba(255,255,255,.025);
+}
+
+#special-offer .so-hero::after {
+  content: '';
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  bottom: -230px;
+  left: -80px;
+  border-radius: 50%;
+  background: rgba(255,148,14,.18);
+}
+
+#special-offer .so-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#special-offer .so-brand {
+  margin-bottom: 24px;
+  color: #FFD18C;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+#special-offer .so-hero h1 {
+  margin: 0 0 18px;
+  color: #fff;
+  font-size: clamp(36px, 5.5vw, 64px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -2px;
+}
+
+#special-offer .so-hero h1 span {
+  color: var(--so-gold);
+}
+
+#special-offer .so-hero p {
+  max-width: 720px;
+  margin: 0 auto 30px;
+  color: rgba(255,255,255,.92);
+  font-size: clamp(16px, 2vw, 20px);
+  line-height: 1.7;
+}
+
+#special-offer .so-hero-note {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 30px;
+  color: #fff;
+  font-size: 13px;
+  letter-spacing: .5px;
+}
+
+/* INTRO */
+
+#special-offer .so-intro {
+  padding: 66px 20px 55px;
+  text-align: center;
+}
+
+#special-offer .so-intro h2,
+#special-offer .so-section-heading h2 {
+  margin: 0 0 18px;
+  color: var(--so-navy);
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -.8px;
+}
+
+#special-offer .so-intro p {
+  max-width: 780px;
+  margin: 0 auto;
+  color: var(--so-muted);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* SERVICES */
+
+#special-offer .so-services {
+  padding: 65px 20px;
+  background: var(--so-cream);
+}
+
+#special-offer .so-section-heading {
+  margin-bottom: 38px;
+  text-align: center;
+}
+
+#special-offer .so-section-heading p {
+  margin: 0;
+  color: var(--so-muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+#special-offer .so-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+#special-offer .so-card {
+  padding: 29px 25px;
+  border: 1px solid #F0E9E0;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 5px 22px rgba(18,50,90,.07);
+}
+
+/* =========================================
+   SPECIAL OFFER - SERVICE CARDS
+========================================= */
+
+/* BASE CARD */
+#special-offer .so-card {
+  padding: 29px 25px;
+  border: 1px solid #F0E9E0;
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-shadow: 0 5px 22px rgba(18, 50, 90, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* CARD HOVER */
+#special-offer .so-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(18, 50, 90, 0.12);
+}
+
+/* CARD TOP */
+#special-offer .so-card-top {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* ICON CONTAINER */
+#special-offer .so-icon {
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+/* SVG ICON */
+#special-offer .so-icon svg {
+  width: 27px;
+  height: 27px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ORANGE CARD */
+#special-offer .so-card-orange .so-icon {
+  background: #FFF1E1;
+  color: #FF940E;
+}
+
+/* BLUE CARD */
+#special-offer .so-card-blue .so-icon {
+  background: #EAF3FF;
+  color: #12325A;
+}
+
+/* CARD HEADING */
+#special-offer .so-card-content h3 {
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #12325A;
+  margin: 0 0 13px;
+}
+
+/* CARD DESCRIPTION */
+#special-offer .so-card-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #526174;
+  margin: 0 0 20px;
+}
+
+/* CARD LIST */
+#special-offer .so-card-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* LIST ITEMS */
+#special-offer .so-card-content li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 12px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #34465B;
+}
+
+/* CUSTOM BULLETS */
+#special-offer .so-card-content li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 700;
+  color: #FF940E;
+}
+
+/* BLUE CARD BULLETS */
+#special-offer .so-card-blue .so-card-content li::before {
+  color: #12325A;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  #special-offer .so-card {
+    padding: 24px 20px;
+  }
+
+  #special-offer .so-card-content h3 {
+    font-size: 21px;
+  }
+
+  #special-offer .so-card-content p {
+    font-size: 15px;
+  }
+
+  #special-offer .so-card-content li {
+    font-size: 14px;
+  }
+}
+
+#special-offer .so-icon {
+  display: flex;
+  width: 49px;
+  height: 49px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 19px;
+  border-radius: 12px;
+  background: #FFF0D9;
+  color: var(--so-navy);
+}
+
+#special-offer .so-icon svg {
+  width: 25px;
+  height: 25px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#special-offer .so-card h3 {
+  margin: 0 0 13px;
+  color: var(--so-navy);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+#special-offer .so-card p {
+  margin: 0 0 15px;
+  color: var(--so-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+#special-offer .so-card ul,
+#special-offer .so-price-card ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#special-offer .so-card li {
+  position: relative;
+  margin: 10px 0;
+  padding-left: 21px;
+  color: #435064;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+#special-offer .so-card li::before {
+  content: '✓';
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: #E58A08;
+  font-weight: 900;
+}
+
+/* PRICING */
+
+#special-offer .so-pricing {
+  padding: 65px 20px;
+  color: #fff;
+  background: linear-gradient(130deg, #062D65, #004AAD);
+}
+
+#special-offer .so-light-heading h2 {
+  color: #fff;
+}
+
+#special-offer .so-light-heading p {
+  color: rgba(255,255,255,.86);
+}
+
+#special-offer .so-pricing-inner {
+  display: grid;
+  max-width: 900px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+  margin: 0 auto;
+}
+
+#special-offer .so-price-card {
+  padding: 35px 30px;
+  border-radius: 14px;
+  background: #fff;
+  color: var(--so-ink);
+  text-align: center;
+  box-shadow: 0 12px 35px rgba(0,0,0,.14);
+}
+
+#special-offer .so-price-card.so-featured {
+  border-top: 5px solid var(--so-orange);
+}
+
+#special-offer .so-price-label {
+  color: var(--so-navy);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+#special-offer .so-price {
+  margin: 15px 0 4px;
+  color: var(--so-navy);
+  font-size: clamp(42px, 5vw, 56px);
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -2px;
+}
+
+#special-offer .so-price small {
+  color: var(--so-muted);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+#special-offer .so-price-card > p {
+  min-height: 46px;
+  color: var(--so-muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+#special-offer .so-price-card ul {
+  margin: 24px 0;
+  text-align: left;
+}
+
+#special-offer .so-price-card li {
+  position: relative;
+  padding: 9px 0 9px 23px;
+  border-bottom: 1px solid #EDF0F4;
+  color: #465267;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+#special-offer .so-price-card li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #E58A08;
+  font-weight: 900;
+}
+
+/* BUTTONS */
+
+#special-offer .so-button {
+  display: inline-flex;
+  width: 100%;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 22px;
+  border: 0;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: .2px;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+#special-offer .so-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 22px rgba(0,0,0,.16);
+}
+
+#special-offer .so-button-orange {
+  color: #202020;
+  background: var(--so-orange);
+}
+
+#special-offer .so-button-blue {
+  color: #fff;
+  background: var(--so-navy);
+}
+
+#special-offer .so-meta-note {
+  max-width: 820px;
+  margin: 30px auto 0;
+  color: rgba(255,255,255,.88);
+  font-size: 14px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* FINAL CTA */
+
+#special-offer .so-bottom {
+  padding: 65px 20px;
+  text-align: center;
+}
+
+#special-offer .so-bottom h2 {
+  margin: 0 0 15px;
+  color: var(--so-navy);
+  font-size: clamp(29px, 4vw, 41px);
+  font-weight: 800;
+}
+
+#special-offer .so-bottom p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  color: var(--so-muted);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+#special-offer .so-bottom .so-button {
+  width: auto;
+  min-width: 230px;
+}
+
+/* MOBILE */
+
+@media (max-width: 760px) {
+  #special-offer .so-hero {
+    padding: 110px 20px 60px;
+  }
+
+  #special-offer .so-grid,
+  #special-offer .so-pricing-inner {
+    grid-template-columns: 1fr;
+  }
+
+  #special-offer .so-intro {
+    padding: 48px 20px;
+  }
+
+  #special-offer .so-services,
+  #special-offer .so-pricing,
+  #special-offer .so-bottom {
+    padding: 48px 18px;
+  }
+
+  #special-offer .so-card {
+    padding: 25px 22px;
+  }
+
+  #special-offer .so-price-card {
+    padding: 30px 23px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #special-offer .so-button {
+    transition: none;
+  }
+}
